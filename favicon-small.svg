@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="54%" r="62%">
+      <stop offset="0" stop-color="#b8861a"/>
+      <stop offset="0.38" stop-color="#5e430c"/>
+      <stop offset="0.75" stop-color="#2a2318"/>
+      <stop offset="1" stop-color="#17140f"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6d6"/>
+      <stop offset="0.45" stop-color="#f0c64a"/>
+      <stop offset="1" stop-color="#a97a0e"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd76a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff8dc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#aura)"/>
+    <circle cx="32" cy="34" r="24" fill="url(#halo)"/>
+  <path d="M10 48 L6 16 L21 30 L32 9 L43 30 L58 16 L54 48 Z" fill="url(#gold)" stroke="#3a2905" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="9" y="47" width="46" height="8" rx="2" fill="url(#gold)" stroke="#3a2905" stroke-width="2.5"/>
+</svg>
