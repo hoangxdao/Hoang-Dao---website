@@ -1,0 +1,64 @@
+code,name,ai
+1,Hanoi,84
+2,Ho Chi Minh,78
+3,Haiphong,39
+4,Da Nang,100
+5,Ha Giang,25
+6,Cao Bang,18
+7,Lai Chau,16
+8,Lao Cai,22
+9,Tuyen Quang,23
+10,Lang Son,19
+11,Bac Kan,19
+12,Thai Nguyen,33
+13,Yen Bai,18
+14,Son La,17
+15,Phu Tho,22
+16,Vinh Phuc,24
+17,Quang Ninh,26
+18,Bac Giang,21
+19,Bac Ninh,24
+21,Hai Duong,27
+22,Hung Yen,31
+23,Hoa Binh,19
+24,Ha Nam,25
+25,Nam Dinh,24
+26,Thai Binh,21
+27,Ninh Binh,24
+28,Thanh Hoa,17
+29,Nghe An,25
+30,Ha Tinh,24
+31,Quang Binh,21
+32,Quang Tri,29
+33,Thua Thien Hue,39
+34,Quang Nam,37
+35,Quang Ngai,24
+36,Kon Tum,27
+37,Binh Dinh,29
+38,Gia Lai,24
+39,Phu Yen,26
+40,Dak Lak,31
+41,Khanh Hoa,29
+42,Lam Dong,25
+43,Binh Phuoc,18
+44,Binh Duong,51
+45,Ninh Thuan,21
+46,Tay Ninh,15
+47,Binh Thuan,19
+48,Dong Nai,34
+49,Long An,16
+50,Dong Thap,20
+51,An Giang,18
+52,Ba Ria - Vung Tau,30
+53,Tien Giang,16
+54,Kien Giang,18
+55,Can Tho,52
+56,Ben Tre,15
+57,Vinh Long,22
+58,Tra Vinh,19
+59,Soc Trang,15
+60,Bac Lieu,13
+61,Ca Mau,14
+62,Dien Bien,12
+63,Dak Nong,20
+64,Hau Giang,14
