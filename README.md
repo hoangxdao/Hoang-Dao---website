@@ -12,3 +12,4 @@ CODE (Python 3, pandas, numpy, pyfixest, scipy, matplotlib)
 - 13_figs.py: figures. 14_ctrl.py, 15_v3.py, 15b.py, 16_ict.py, 17_trend.py, 18_more.py, 19_ladder.py: controls, codings, SDID, broadband IV, trends, leave-one-out, ladder.
 - 20_trends2.py: student-oriented exposure. 21_timing.py: cohort-specific exposure. 22_placebo.py: placebo post-periods.
 Run scripts from the code/ folder in numeric order (11 onwards needs only the files in data/).
+- 24_calib.py: calibrated illustration of Corollary 1. 25_mobility.py: province pandemic-mobility controls (needs Google's public Community Mobility Report CSVs for Vietnam; the derived province-cohort file is data/mobility_province_cohort.csv). 26_youtube.py: YouTube-search exposure (data/trends_youtube.json).
