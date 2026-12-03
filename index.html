@@ -527,7 +527,7 @@ function viewHome(){
 let resFilter='all';
 function paperHTML(p){return `<article class="paper" id="paper-${p.id}"><div class="side"><span>${esc(p.date)}</span>${p.jel?`<span>${t('jel')} ${esc(p.jel)}</span>`:''}</div><div>
   <h3>${esc(p.title)}</h3><p class="auth">${esc(p.authors)}</p>${p.note?`<div class="note">${esc(p.note)}</div>`:''}${p.sub?`<div class="note">${t('submitted')} <i>${esc(p.sub.j)}</i>, ${lang==='vi'?p.sub.d.split('-').reverse().join('/'):new Date(p.sub.d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</div>`:''}
-  <details class="abs-d"><summary>${t('abstract')}</summary><p class="abs">${p.abstract}</p><p class="kw"><b>${t('keywords')}:</b> ${esc(p.keywords)}</p></details>
+  ${p.abstract?`<details class="abs-d"><summary>${t('abstract')}</summary><p class="abs">${p.abstract}</p>${p.keywords?`<p class="kw"><b>${t('keywords')}:</b> ${esc(p.keywords)}</p>`:''}</details>`:''}
   <div class="btnrow" style="margin-top:10px"><button class="wbtn sm" data-req="${p.id}" type="button">${t('request')}</button>${p.extra?`<a class="wbtn sm ghost" href="${p.extra.url}">${esc(p.extra.label)} ↗</a>`:''}</div></div></article>`;}
 function viewResearch(){
   const fields=Object.keys(S.groups).map(g=>{const ps=S.papers.filter(p=>p.group===g);return `<details class="field" id="field-${g}"${resFilter===g?' open':''}><summary><span class="fname">${esc(L(S.groups[g]))}</span><span class="fcount">${t('papersN')(ps.length)}</span><span class="fprev">${esc(ps.map(p=>p.title.split(/[?:]/)[0]).join(' · '))}</span></summary><div class="fbody">${ps.map(paperHTML).join('')}</div></details>`;}).join('');

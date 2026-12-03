@@ -16,7 +16,7 @@ window.SITE = {
   {
    "id": "cheaper-seats",
    "group": "io",
-   "title": "Cheaper Seats, Thinner Service? Competition and the Value of Safety Stock in U.S. Airline Networks",
+   "title": "Choice or Constraint? Which Flights Airlines Cancel When a Hub Is Disrupted",
    "authors": "Hoang Dao",
    "date": "2026-10",
    "jel": "L93, L13, L15, D43, M11",
@@ -25,10 +25,10 @@ window.SITE = {
     "label": "Replication package (Zenodo)",
     "url": "https://doi.org/10.5281/zenodo.23905046"
    },
-   "abstract": "Airlines protect their schedules with spare aircraft and reserve crews, a safety stock whose value to the carrier depends on how many passengers each protected departure carries and on how much each passenger is worth. I embed a pooled newsvendor in a multi-product airline oligopoly, so that fares and price sensitivity set the value of the buffer, and derive four predictions: cancellations fall with passengers per departure, scale economies in spares shrink when disruptions are correlated, more price-sensitive passengers are worth less to protect, and a carrier short of spares cancels its least valuable departures fifirst. Demand and supply are estimated jointly by era for 1993–2025 with one set of own and rival cost instruments and pre-specified exclusions; the nesting parameter is identified from the pricing conditions and Bertrand conduct is not rejected in four of five eras. The quantity predictions find support. Measured per scheduled departure, so that cancellations cannot raise it mechanically, load predicts reliability across carrier-airport stations, also with lagged-load and shift-share instruments. Daily disruptions are strongly overdispersed and correlated across carriers, and scale economies appear for carriercaused cancellations but not for weather-driven ones. Within airports Southwest entered, fuller flights are protected. The valuation prediction is not confirmed. In counterfactuals, removing Southwest from its 2019 markets raises rivals’ fares by about 4.5 percent and lowers their cancellation rate by 0.4 points while schedules are fixed; per dollar of fare change, a return to the price sensitivity of 2009–2014 costs about 1.5 times as much reliability through traffic alone, and the model bounds the additional valuation effect.",
+   "abstract": "When an airline runs short of capacity, whose flights are cancelled? I model recovery as a programme allocating scarce hub capacity among flight cycles, with exact shadow prices, and derive two objects data can reveal: the pool over which a shortfall is shared and the priority with which it is rationed. In tail numbers for 100 million U.S. flights, on the day of operation the pool is the hub's rotations: weather at a distant hub raises cancellations only on departures whose aircraft pass through that hub. Within the pool the priority tracks value. Among one carrier's routes into the same hub on the same day and arrival hour, those losing flights have fewer seats, lower loads, lower fares and fewer connecting passengers. The gradient holds within aircraft size classes, separately for mainline and regional operators, with weather records as instruments and in a Poisson model; routes where competitors carry more local traffic are protected. When other carriers cancel over a tenth of their flights at a hub, the thinnest quarter of routes loses 25 percent of its departures and the thickest 17. Carriers code almost none as their own. Over weeks the pool widens to the fleet of a pilot type rating: when the 737 MAX 9 was grounded in January 2024, United cancelled 15 percentage points more of the flights planned on it, and 5 points more of its other 737 flights, than of its Airbus flights at the same stations and dates. Evidence on rebooking is mixed.",
    "sub": {
-    "j": "Transportation Research Part B",
-    "d": "2026-11-09"
+    "j": "Research in Transportation Business & Management",
+    "d": "2026-11-29"
    }
   },
   {
@@ -55,8 +55,8 @@ window.SITE = {
    "keywords": "airline operations; irregular operations; cancellations; recovery priorities; entry threat; Southwest Airlines; triple differences",
    "abstract": "When an airline must cancel flights, it chooses which passengers lose their trip. This paper asks whether competition changes that choice. At fifteen airports that Southwest Airlines entered between 2004 and 2017, I compare incumbents’ routes that Southwest entered or threatened with their other routes from the same airport in the same quarter. Cancellations rise by 0.23 percentage points on threatened routes, about 12 percent of their pre-entry rate; the estimate survives carrier-specific far-endpoint shocks and inference designed for few clusters, while a linear pre-trend as steep as its imprecise point estimate would erase it. The effect on directly entered routes is smaller and does not survive every test. Using every reporting carrier’s daily cancellations, I separate rationing during shortages from a standing loss of priority: on threatened routes about two-thirds of the excess falls on days when neither the airport nor the incumbent’s own network shows any sign of a shortage. The excess is concentrated on threatened routes that Southwest was likely to enter, begins with Southwest’s fifirst flights rather than its announcement, does not track the incumbent’s fare cut, and falls on flights whose passengers the incumbent can rebook on its own departure within four hours. Incumbents do not protect flights that Southwest shadows. At the average entered airport the shift moves about 110 cancellations a year onto contested routes.",
    "sub": {
-    "j": "International Journal of Industrial Organization",
-    "d": "2026-11-03"
+    "j": "Journal of Economics & Management Strategy",
+    "d": "2026-11-16"
    }
   },
   {
@@ -72,7 +72,7 @@ window.SITE = {
   {
    "id": "bitter-harvests",
    "group": "env",
-   "title": "Bitter Harvests: Frost, Substitution and the Incidence of Supply Shocks in the World Coffee Market",
+   "title": "Bitter Harvests: Climate Shocks, Substitution, and the Arabica–Robusta Balance of the World Coffee Market",
    "authors": "Hoang Dao",
    "date": "2026-10",
    "jel": "Q11, Q02, Q17, O13, Q54",
@@ -91,7 +91,7 @@ window.SITE = {
    "date": "2026-10",
    "jel": "Q54, Q11, Q17, F14, L13, O13",
    "keywords": "climate change; incidence; commodity markets; coffee; adaptation; degree days; structural estimation",
-   "abstract": "Coffee is grown in a narrow tropical belt and drunk mostly in temperate high-income countries, so climate damage to coffee trees reaches consumers through world prices. I estimate a structural model of the world green-coffee market with two imperfectly substitutable species, heat-sensitive yields, intermediaries with buying power and inelastic demand, and use it to measure who bears the damage. (1) Damage is local and convex. On crop-calendar-aligned ERA5 degree days, 100 harmful degree days lower Arabica yields by 0.153 log points (s.e. 0.044) net of all common shocks; in 255 Brazilian conilon municipalities they lower Robusta yields by 0.182 (s.e. 0.038). (2) The sign of incidence is robust; its magnitude is not. SSP5-8.5 raises the real Arabica price in 2050 relative to no further warming in every specification and in 86-90% of parameter draws at every supply horizon, but by 21.5% (90% band -9 to 76%) with the estimated ten-year supply elasticity and 5.4% if capacity responds with unit elasticity over decades. Consumers lose and aggregate farm revenue rises, while output falls sharply in the Central American lowlands. (3) Adaptation is a treadmill. Yield-raising adaptation lowers farm surplus at every horizon. Compensating growers and intermediaries costs $24.6 billion a year; raising it through an excise on green coffee would need a 156% rate, because supply is almost as inelastic as demand, so the transfer should be raised lump-sum.",
+   "abstract": "Arabica and Robusta coffee differ in heat tolerance, so climate change is a species-biased supply shock to an inelastic world market. I show that such a shock moves the premium of the more exposed variety by the exposure gap over the substitution plus supply elasticities, with a demand term that vanishes when the two species' supply elasticities are equal, and that exit of damaged land is part of the supply elasticity. Estimating the primitives with degree-day damage functions for both species, subnational Robusta panels from Brazil and India and frost-driven supply responses, SSP5-8.5 raises the Arabica-Robusta price ratio in 2050 by a median of 19% relative to no further warming, in 86% of draws. The real Arabica price rises by a median of 9%, while the price index, and with it the burden on drinkers as a whole, rises in only 58% of draws.",
    "sub": {
     "j": "Journal of Environmental Economics and Management",
     "d": "2026-11-09"
@@ -100,12 +100,12 @@ window.SITE = {
   {
    "id": "priced-by-degree",
    "group": "env",
-   "title": "Priced by the Degree? A Meta-Analysis of Climate Projections for Coffee and the Market-Relevant Unknown",
+   "title": "Coffee's projected climate damage has shrunk but land exit remains unidentified",
    "authors": "Hoang Dao",
    "date": "2026-10",
    "jel": "Q54, Q11, Q17, Q13, C83, O13",
    "keywords": "climate change; meta-analysis; coffee; decline effect; land exit; commodity prices; incidence",
-   "abstract": "Projections that climate change will shrink the land suitable for coffee are widely quoted but hard to compare, and they say nothing about prices. I place 289 projections from 47 studies on a common dose, the global warming between each study’s baseline and future climate, and ask two questions: why do the projections disagree, and what would turn them into a statement about supply? First, the literature’s damage has declined sharply over time. Across all vintages each 1°C of global warming removes 26.9 log-percent of suitable land (s.e. 7.4), but studies using current (CMIP6) climate models find no net loss (1.7, s.e. 6.2). About half of that generational shift survives country fixed effects that compare generations within the same origins, so the decline effect is partly geography: recent studies look at cool highlands. Results hold with multiply imputed variances and with equal study weights, and there is no small-study effect. Second, suitability becomes supply only through the share γ of land called unsuitable that actually leaves production. A backcast against 60 years of FAOSTAT area with origin-specific warming, origin trends and year effects cannot reject either γ = 0 or γ = 1, and 30 m satellite data show no canopy loss on coffee land whose climate has passed suitability thresholds, which rules out exit by clearing. Third, through the suitability channel alone, reaching 2°C raises the world price by a median 11.3% (90% interval −4.4 to 61.7%) with geography-adjusted current damage; γ and the meta-regression account for four-fifths of that uncertainty, while entry onto newly suitable land barely matters.",
+   "abstract": "Coffee supports some 25 million farming households, and projections that warming will shrink its growing land are widely used to judge supply and price risks. Harmonising 289 projections from 47 studies on the warming simulated by each study's own climate models, I find that older studies imply a loss of 38 log-percent of suitable land per degree of global warming whereas studies using current models (CMIP6) find no net loss, a decline whose split between better models and cooler study regions can be bounded but not pinned down. Suitability becomes supply only through the share of unsuitable land that leaves production, which a model of perennial-crop exit makes price-dependent and which national, Brazilian and Colombian municipal, and satellite data do not identify, although the best-controlled designs favour slow exit. Reaching 2 °C therefore raises the world coffee price by 0% to 40% depending on that share, by about 8% if a quarter of unsuitable land exits and 18% if half does. Because demand is inelastic, consumers bear most of the cost while farm revenue rises, so how much land farmers abandon matters more than how much models call unsuitable.",
    "sub": {
     "j": "Nature Food",
     "d": "2026-11-04"
@@ -119,7 +119,7 @@ window.SITE = {
    "date": "2026-10",
    "jel": "I21, I28, O33, H75, H83",
    "keywords": "digital government; e-government; education technology; examination marking; continuous treatment; equivalence test; Vietnam",
-   "abstract": "Governments spend heavily on digitising public administration, including schools, yet experimental evidence finds that technology raises learning mainly when it changes instruction. We link Vietnam’s national Digital Transformation Index for all 63 provinces to a 2017 to 2024 panel of high-school graduation examination results and to about seven million candidate records. Moving a province from the 25th to the 75th percentile of digital capacity changed its results on the machine-scored multiple-choice papers by −0.033 points after 2021, and equivalence tests exclude effects of 0.1 standard deviations of individual scores per standard deviation of capacity. The null holds with a pre-policy dose (the 2019 ICT Index), when the 2021 index is instrumented by it, under controls for post-pandemic exam easing, and with wild cluster bootstrap and randomisation inference. Digital infrastructure shows no association with results, and teacher stocks and teaching loads do not respond. Literature, the one paper marked by provincial examiners, rose by about 0.05 standard deviations relative to machine-scored papers per standard deviation of capacity, with no pre-trend over five pre-policy years, but this difference is not statistically robust. Provincial digital government did not raise learning in its first three cohorts.",
+   "abstract": "Provincial governments across middle-income Asia are digitizing school administration at scale, yet trials suggest that technology raises learning mainly when it changes instruction. We ask whether this lesson holds for system-wide school digitization in Vietnam, where all 63 provinces turned a national digital transformation program into local plans after 2020. Linking the provincial Digital Transformation Index to about seven million graduation examination records from 2017 to 2024, we estimate continuous-dose difference-in-differences models that control for pandemic exposure, baseline covariates, and region-by-year shocks, with a pre-policy dose, a dose purged of baseline development, and bounds for violations of parallel trends. Machine-scored achievement moved by 0.007 standard deviations per standard deviation of digitization intensity (95% CI −0.019 to 0.032), by −0.009 in the preferred specification, and by 0.010 for the 2024 cohort, the first exposed throughout upper secondary school. Equivalence tests reject effects of 0.05 standard deviations. A breakdown first-stage analysis maps the reduced form into schools: a full-exposure effect of 0.2 standard deviations per digitized school could hide behind these estimates only if one standard deviation of provincial intensity moved fewer than one school in six. A within-candidate contrast between English, the subject most exposed to online resources and connected classrooms, and Mathematics gives 0.004 (standard error 0.010). Participation, teaching inputs, and subgroups of provinces show no response. System-scale administrative digitization did not raise learning in its first three cohorts; programs that aim to raise achievement need to change instruction, and governments should measure classroom use rather than adoption.",
    "sub": {
     "j": "International Journal of Educational Development",
     "d": "2026-11-09"
@@ -152,12 +152,16 @@ window.SITE = {
   {
    "id": "double-edged-connectivity",
    "group": "health",
-   "title": "Double-Edged Connectivity: Digital Access, Vaccine Shocks and Childhood Immunisation in Vietnam, 2010 to 2024",
+   "title": "When Everyone Hears: Who Lost the Newborn Hepatitis B Dose after Vietnam's 2013 Vaccine Scare",
    "authors": "Hoang Dao",
    "date": "2026-10",
    "jel": "I12, I18, D83, O33, H75",
    "keywords": "vaccine hesitancy; digital access; information shocks; vaccine supply; decentralisation; Vietnam",
-   "abstract": "Digital connectivity lowers the cost of finding vaccines but widens exposure to alarming news. Using a 2010 to 2024 panel of Vietnam’s 63 provinces and a digital access index (DAI) built from 2.4 million speed tests, we study two nationwide shocks to childhood immunisation: the 2013 vaccine-safety scare and the 2023 decentralisation of vaccine financing, which caused stock-outs. In the four years after the scare, a one-standard-deviation higher DAI is associated with 1.0 percentage point lower recorded full immunisation (clustered p = 0.014; wild-bootstrap p = 0.06), with flat pre-trends. The estimate depends partly on the speed component of the index. In 2023 better-connected provinces lost less coverage, but the gradient falls from 4.3 to 2.6 points and loses significance once baseline literacy is controlled for. The opposite signs fit a model in which connectivity amplifies information shocks and cushions supply shocks. Private vaccine supply and education could produce the same pattern, however, so we treat it as suggestive and test those channels directly."
+   "abstract": "Vaccine scares in rich countries hit the children of educated parents hardest. We ask whether this holds where television reaches almost every home. In July 2013 three newborns died in Vietnam after the hepatitis B birth dose, setting off a national scare. Using card-dated survey records, we compare each child's birth dose with BCG given at the same contact. The scare cut receipt of the birth dose within a week by 17 percentage points, with a break of about 30 points on the day of the deaths, and the dose was forgone rather than delayed. The fall came from mothers who watched television daily and did not vary with education, wealth or computer ownership: we rule out gradients larger than 7 points per standard deviation of household resources. The same resource index does predict who obtained a scarce vaccine during a shortage in the same households, so the flat gradient is not an artefact of a noisy measure.",
+   "sub": {
+    "j": "Economics and Human Biology",
+    "d": "2026-11-30"
+   }
   },
   {
    "id": "hospital-pricing",
@@ -167,10 +171,10 @@ window.SITE = {
    "date": "2026-10",
    "jel": "I11, I18, H42, H21, D62, O15",
    "keywords": "congestion pricing; non-price rationing; health-care hierarchy; physician attention; hospital autonomy; diversion ratios; Vietnam",
-   "abstract": "When public hospitals are cheap and crowded, care is rationed by waiting and by physician attention, so a higher money price can lower the full price of care. I derive a pricing rule for a hierarchy of congestible hospitals: price the tier that is congested now, at its marginal external congestion cost net of the congestion that deterred patients carry to the tiers that receive them; stop where either the priced tier or the receiving tier reaches its safety tipping point; and return the revenue where congestion is not. The rule rests on an exact formula for optimal tier prices in a model in which patients differ in income and acuity and physicians ration attention as caseload rises; equilibrium is unique for any choice model with gross substitutes. Hospitals that keep surcharge revenue spend it on what attracts patients and so re-congest the tier. In Vietnam, where referral reforms moved congestion from central to provincial hospitals, the rule says to price the provincial tier. Because district hospitals are already past their tipping point in many provinces, a district fee cut is a poor vehicle for the revenue: a credit against insurance contributions in the province that paid it keeps the efficiency gain and leaves the poorest quintile better off on average, although poor patients with severe conditions lose financial protection unless the poorest two quintiles are exempt. The quantification fits eleven public moments with eight parameters, predicts held-out provinces and the regional pattern of the 2021 reform, which it was not fitted to, and uses facility-survey data on district occupancy and patient-reported attention. The money magnitudes are uncertain and scale with the attention technology; the ranking of the core designs holds across 32 models.",
+   "abstract": "When public hospitals are cheap and crowded, care is rationed by waiting and by physician attention, so a higher money price can lower the full price. I derive optimal prices for a hierarchy of congestible hospitals. A tier's surcharge equals its marginal external congestion cost net of the congestion that deterred patients carry to other tiers, bunches at the safety tipping point of the priced or the receiving tier, and its revenue must return where congestion cannot form. Simulations for Vietnam show that single-facility pricing forfeits half the gain and that a provincial credit raises the average surplus of the poorest quintile, although poor patients with severe conditions need an exemption to be protected. Diversion ratios estimated from Mexico's COVID-19 hospital designations put the diversion correction at a sixth to a third of the priced tier's own externality even where most displaced patients leave the network.",
    "sub": {
-    "j": "Journal of Health Economics",
-    "d": "2026-11-14"
+    "j": "The European Journal of Health Economics",
+    "d": "2026-12-02"
    }
   },
   {
@@ -249,10 +253,10 @@ window.SITE = {
    "date": "2026",
    "jel": "J12, J15, K36, O15",
    "keywords": "child marriage; minimum marriage age; civil registration; misreporting; law and custom; ethnic minorities; Vietnam",
-   "abstract": "On 1 January 2015 Vietnam stopped registering marriages of seventeen-year-old girls, and in April 2015 it launched a scheme against child marriage in ethnic-minority areas that provinces funded and rolled out over the following years. We ask whether these reforms changed when girls enter unions or only how the unions are recorded. A model with three responses to the age rule (waiting until eighteen, a customary union outside the register, and a union recorded or reported at eighteen) yields joint predictions for the hazard at seventeen, the count of unions at eighteen and the registration status of early unions. We test them with a pre-registered set of designs: registration measures from the 2020 to 2021 Multiple Indicator Cluster Survey, Ministry of Justice counts of registered first marriages and the registration of first births; a discrete-time hazard of first union in the 2019 Census with exposure set by the legal calendar; tests for misreporting of seventeen as eighteen that need no month of birth; and a continuous-intensity difference-in-differences that uses provincial funding of the scheme, coded from legal documents.",
+   "abstract": "Household surveys are the independent check on registers when governments legislate against child marriage. We show that surveys which ask about unions while the bride is below the legal age miss many of them. Our audit compares the same calendar dates as reported at the time and as rebuilt from the dated histories of later survey rounds. In Vietnam, four overlapping MICS rounds (41,731 women) date unions and births to the month. Concealment is proportional to the stock of underage unions and redating to the flow of new ones, so a cluster-bootstrap minimum-distance estimator separates them: about three in five unions begun before 18 are unreported while the woman is under 18 (0.62; 95 percent interval 0.55 to 0.84), or about half net of deferred co-residence. The gap lies entirely in childless unions, while births and unions with a birth show none, which argues against attrition and omission. First conceptions rise only modestly at 18, so customary rites with co-residence deferred to the legal age explain about a quarter of the gap. Concealment persists at 17, the registrar's operative age before 2015, and ends at 18, the statutory age. In 51 survey populations the same age signature appears, with concealment of 0.27 below 18 and little above; where the law allows marriage at 16, concealment at 16-17 is lower, although that cross-country contrast is imprecise once regions are compared with themselves. Vietnam's four official ledgers of child marriage, which disagree by a factor of ten, reconcile under the model, and adult reports show no detectable fall in underage unions after the 2015 reform.",
    "sub": {
-    "j": "Asian Population Studies",
-    "d": "2026-11-09"
+    "j": "Demographic Research",
+    "d": "2026-11-25"
    }
   },
   {
@@ -277,21 +281,21 @@ window.SITE = {
    "date": "2026",
    "jel": "G12, G18, G23, G38, H74, Q48",
    "keywords": "anti-ESG regulation; divestment; capital-market integration; inelastic markets; event study; randomization inference; Texas SB 13",
-   "abstract": "Texas Senate Bill 13 (2021) blacklists asset managers and banks that “boycott” fossil-fuel companies, on the premise that exclusion raises the cost of capital of Texas energy producers. We ask who gains and who pays. A demand-system model implies that a state mandate can create a headquarters-specific equity gain only through local investors’ overweight in local firms, while any common gain is shared by fossil shareholders everywhere and the cost of excluding bidders from municipal auctions stays at home. Using five legal-status events from the 2021 signing to the 2026 Fifth Circuit stay, event-level randomization inference and news-timed windows, we find that the 0.95 percentage point Texas differential in a broad fossil sample disappears when Texas producers are compared with other producers drawn from the full listed universe, including ADR and over-the-counter lines, and when returns are measured from the first news report. Inverting the randomization test bounds the Texas-specific change in the cost of capital at 1 to 4 basis points per event, and a comparison of all fossil firms with factor-matched non-energy firms bounds the nationwide change at 6 to 10 basis points. Ten quarters of 13F holdings show no local overweight. In 5,907 competitive municipal sales from November 2024 to July 2026, an enforceable law removes about one bidder from the average Texas sale, and each bidder is worth 2 basis points of interest cost, so the 2026 cost of the procurement ban is small: the banks that left Texas in 2021 had largely returned.",
+   "abstract": "Climate-motivated investors and lenders have pulled back from fossil fuels, and several U.S. states now push back, barring public contracts with financial firms that limit fossil-fuel finance. We study the first such statute, Texas Senate Bill 13 (2021), and ask whether it lowered fossil producers' cost of capital, the channel through which it could affect drilling and emissions, and what it cost the state. A demand-system model shows that, in an integrated capital market, a state mandate creates a headquarters-specific gain only if local investors overweight local firms, while the cost of conditioning eligibility to bid for municipal debt stays in the state. Using five legal-status events, event-level randomization inference and control groups fixed by rules that use only pre-law data, we find no Texas-specific change in producers' cost of capital: the bound is 2 to 3 basis points per event, about the smallest effect the design can detect, and the one-point gain of a naive comparison appears only when returns are measured from before the news. In 5,907 hand-collected competitive municipal auctions, an enforceable law makes every dealer less likely to bid on Texas sales, not only the banks it targeted, and removes about one bidder per sale; priced at the value of a bidder, this is a few basis points on the sales those banks would contest, while removing the targeted banks outright would cost less than one. Shielding producers from climate-motivated exclusion did little for them, while making eligibility to bid for the state's debt conditional on a political test thinned its auctions.",
    "sub": {
-    "j": "Journal of Environmental Economics and Management",
-    "d": "2026-11-13"
+    "j": "Energy Economics",
+    "d": "2026-11-23"
    }
   },
   {
    "id": "supply-disruptions",
    "group": "fin",
    "title": "Upstream Supply Disruptions and Firm Performance: A Meta-Analysis of Quasi-Experimental Evidence, with Implications for Vietnam",
-   "authors": "Hoang Dao, with Dung Pham and Do Dinh Thu",
+   "authors": "Hoang Dao, Dung Pham, Do Dinh Thu",
    "date": "2026",
    "jel": "F14, L14, D22, C83, O53",
    "keywords": "supply chain disruption; production networks; meta-analysis; publication bias; Vietnam",
-   "abstract": "How much does a firm lose when its suppliers are disrupted? We synthesise 357 estimates from 21 quasi-experimental studies that relate pre-determined exposure to upstream shocks (natural disasters, lockdowns, conflict, cyberattacks and input tariffs) to firm, plant or industry outcomes, guided by a production model with quantity constraints. Selective reporting is strong. Naive averages imply revenue losses of about 10 log points for exposed firms, whereas selection-corrected estimates range from about 1 to 2.5 log points, and the most conservative correction cannot be distinguished from zero. Heterogeneity is very large, so this is a benchmark for a typical exposed firm rather than a universal effect. Losses appear larger for lockdowns, specific inputs and thin inventories, although these patterns rest on few studies. Illustrative input-output scenarios suggest that a severe, one-quarter cut in Chinese inputs would lower output in Vietnam’s most exposed manufacturing industries by several per cent, and by considerably more if inputs cannot be substituted in the short run."
+   "abstract": "How much does a firm lose when its suppliers are disrupted? We synthesise 357 estimates from 21 quasi-experimental studies that relate pre-determined exposure to upstream shocks (natural disasters, lockdowns, conflict, cyberattacks and input tariffs) to firm, plant or industry outcomes, and we read them through a production model with quantity constraints. Selective reporting is strong. Naive averages imply revenue losses of about 10 log points for exposed firms, whereas selection-corrected estimates lie between about 1 and 2.5 log points, and the most conservative correction cannot be distinguished from zero. Heterogeneity is very large, so this is a benchmark for a typical exposed firm rather than a universal effect. The strongest evidence for near-Leontief short-run technology, a US cross-industry lockdown elasticity, exceeds first-order cost-share bounds. A triple-difference design on 480 European country-industry cells, which compares countries with different China dependence within the same industry and month, finds no effect of China exposure in 2020 and rules out amplification beyond about three times the first-order prediction; the cross-industry design yields a smaller elasticity that fails a placebo test. Losses appear larger for lockdowns, specific inputs and thin inventories, although these patterns rest on few studies. A short input-output application shows what the corrected magnitudes imply for Vietnam."
   },
   {
    "id": "cycle-of-nations",
@@ -306,15 +310,15 @@ window.SITE = {
   {
    "id": "who-bought-the-farm",
    "group": "hist",
-   "title": "Who Bought the Farm? Debt, Forced Sales and Creditors in the American Farm Crisis",
+   "title": "Title, Not Value: Farm Debt, Forced Sales and Land in the American Depression",
    "authors": "Hoang Dao",
    "date": "2026-11",
    "jel": "N52, N22, G33, Q15",
    "keywords": "fire sales; farm foreclosures; creditors; lien seniority; Great Depression",
    "abstract": "Who acquires assets in a fire sale, creditors or outside buyers? I study the American farm crisis of the 1930s with newly transcribed census records for 1,054 counties of the North Central states and court-house and lender records. Comparing neighbouring counties on opposite sides of a state line, which had moved in parallel before the crisis, a one-standard-deviation higher share of mortgaged owner farms in 1930 lowered the number of owner-operators by 1.4% by 1935; within states, with county controls, the owner share of operators fell by 0.64 points, an effect robust to large violations of parallel trends. The land went first to creditors: in fifteen Iowa counties, insurance companies and land banks brought 8% of foreclosures in 1921–25 and 61% in 1931–32, a thirteen-fold rise per dollar lent, as lien seniority predicts once land values fell below their lending limits. Counties that lost more owners swung against whichever party governed, a political echo of the expected sign but fragile to pre-crisis trends.",
    "sub": {
-    "j": "Explorations in Economic History",
-    "d": "2026-11-12"
+    "j": "Historical Methods",
+    "d": "2026-11-29"
    }
   },
   {
@@ -330,12 +334,16 @@ window.SITE = {
   {
    "id": "capital-leaves-town",
    "group": "pub",
-   "title": "When the Capital Leaves Town: The Local Footprint of the State after Viet Nam's 2025 Provincial Mergers",
+   "title": "When the Capital Leaves Town: Seat Assignment and People Present in Viet Nam's Territorial Consolidation",
    "authors": "Hoang Dao",
    "date": "2026-11",
    "jel": "H11, H77, R12, O18, P26",
    "keywords": "capital cities; administrative reform; public employment; local multiplier; synthetic difference-in-differences; night lights; NO₂; Viet Nam",
-   "abstract": "On 1 July 2025 Viet Nam merged 63 provinces into 34, and 29 provincial capitals lost their governments on the same day. Using satellite measures of midday and night-time activity for 63 capitals and 268 never-capital towns from 2019 to October 2026, and hand-collected counts of the staff who moved, we ask how much of a town’s activity depends on the presence of the state. Against synthetic controls from three co-primary donor pools, lost capitals changed by −2.3 to −0.7 percent in radiance and −0.3 to +1.3 percent in NO₂; no SDID specification shows a significant decline, while unweighted comparisons that do also “find” one in a placebo year. Calibrating the response of NO₂ to activity on the 2020 lockdown, the most precise comparisons reject the midday loss implied by a unit local multiplier on the departing payroll, and all exclude multipliers above about three. Lost capitals did fall two to eight percent behind their winning partners at night, a gap that cannot be attributed to a loss at the old seat."
+   "abstract": "Territorial consolidation forces governments to decide which town keeps the seat. On 1 July 2025 Viet Nam merged 63 provinces into 34, and 29 provincial capitals lost their governments at once. Rebuilding open Speedtest device counts on the pre-reform map, we compare each capital that lost the seat with the capital that kept it in the same new province. Within a quarter the loser fell 10 percent behind the winner in mobile devices present, net of its surrounding region, and the gap persisted for sixteen months. Hinterland communes that lost easy access to the seat lost no measurable presence.",
+   "sub": {
+    "j": "Territory, Politics, Governance",
+    "d": "2026-11-30"
+   }
   },
   {
    "id": "address-shock",
@@ -345,7 +353,7 @@ window.SITE = {
    "date": "2026-11",
    "jel": "D83, H11, O18, R12, L86",
    "keywords": "addresses; registries; state capacity; coordination; administrative reform; information frictions; Vietnam",
-   "abstract": "On 1 July 2025 Vietnam rewrote almost every address in the country overnight: it abolished the district tier, merged 10,047 communes into 3,321 and 63 provinces into 34. I use this shock to measure how fast a society and its public registries move from an old system of place names to a new one. I build a complete old-to-new commune crosswalk from the enabling resolutions, compute for each address how much it changed, and link every commune to daily Vietnamese Wikipedia traffic from January 2023 to October 2026, which serves as a high-frequency record of place-name lookups. Within the same former district, attention to communes whose name was abolished falls by 73 percent relative to communes whose name survived, with flat pre-trends and an estimate near zero (0.04) for a placebo reform dated a year earlier. The loss scales with a continuous measure of address change. The old-name share of lookups drops from 0.67 to 0.40 at the switch and then decays at 9.8 percent a month (half-life 7.1 months), faster in urban wards. Exploiting the staggered conversion of about 6,600 old-name pages into redirects, I show that a registry update cuts old-name lookups by 86 percent but raises new-name lookups by only 17 percent, so roughly a third of displaced demand is rerouted. A gravity model with a verification friction maps these paths into the time profile of transaction costs and yields a testable restriction for transaction data."
+   "abstract": "On 1 July 2025 Vietnam rewrote almost every address in the country overnight: it abolished the district tier, merged 10,047 communes into 3,321 and 63 provinces into 34. I use the shock to ask how fast a society moves from an old system of place names to a new one, and who does the moving. I build a complete old-to-new crosswalk from the enabling resolutions and link every commune to daily Vietnamese Wikipedia lookups from January 2023 to October 2026, following each page through renames, redirects and deletions with its full edit history. Within the same former district, lookups of abolished names fall by 73 percent relative to surviving names, the fall scales with how much the address string changed, and it survives comparisons with communes that were not merged at all, which rules out a mechanical inflow to surviving names. The edit history separates two sources of this decline. Before its page is touched, an abolished name keeps a constant gap of about 0.8 log points for a year, so private learning is slow (about 2 percent a month). Registry updates do most of the work, and how they are made matters as much as when. Old-name pages were redirected or deleted in district batches, 93 percent of them by one volunteer editor, over fourteen months and at times unrelated to prior demand or its trend. An update cuts old-name lookups by about 65 percent either way. Where the old page became a redirect, about three quarters of the displaced demand reached the new name; where it was deleted, almost none did, and total lookups fell by a fifth. Clickstream records place the difference in search-engine arrivals. A model with stale records and a verification friction maps these paths into the time profile of transaction costs and yields a testable restriction for transaction data."
   },
   {
    "id": "whose-district",
@@ -365,8 +373,7 @@ window.SITE = {
    "date": "2026-11",
    "jel": "D44, D73, H57, H77, R50",
    "keywords": "public procurement; favoritism; jurisdiction size; administrative boundaries; auctions with entry; Vietnam",
-   "abstract": "Local firms win a disproportionate share of public contracts almost everywhere, yet it is hard to tell whether buyers favor firms because of where they pay taxes or because of whom they know. On 1 July 2025 Vietnam merged 63 provinces into 34, turning 2,239 km of provincial borders into internal lines overnight while leaving firms, roads and personal networks in place. I use this reform to separate administrative favoritism, which should follow the new boundary, from relational favoritism, which should stay attached to the old one. A model of costly entry with Poisson participation delivers closed forms for the number of bidders, the single-bid share and the price-to-estimate ratio, shows that the merger raises entry in proportion to a buyer’s pre-reform exposure to bidders from former neighboring provinces, and proves that a conditional logit of award decisions with contract fixed effects separately identifies the two kinds of favoritism. The empirical design combines this award-level decomposition with a continuous-exposure difference-in-differences that absorbs new-province-by-month shocks, so that the bundled disruption of the reform does not contaminate the estimates. A Monte Carlo on Vietnam’s real geography shows that the design recovers the true parameters while the conventional merged-versus-unmerged comparison is biased toward zero. Estimation on the national e-procurement system is in progress.",
-   "note": "Draft, estimates in progress"
+   "abstract": "Do public buyers favor local firms because they are close, because they belong to the buyer's jurisdiction, or because officials keep their old suppliers? Dutch municipal mergers move the jurisdictional line without moving any firm. Using 69,172 municipal contract awards from 2006 to 2026 and a conditional logit of the winner's location, I find that home bias exists only where officials choose whom to invite (0.44 log points, s.e. 0.14). When the line moves, firms from the former neighboring municipality gain 0.92 log points in these discretionary procedures relative to open tenders, within two years and mostly through firms that had never supplied the merged territory. Fake mergers between never-merged neighbors rarely produce gains this large. Favoritism here follows the jurisdiction, and only where rules let officials choose."
   },
   {
    "id": "priced-by-decree",
@@ -380,7 +387,7 @@ window.SITE = {
   },
   {
    "id": "partition-designs",
-   "group": "pub",
+   "group": "metrics",
    "title": "Causal Inference When the Map Changes: Partition Designs for Administrative Boundary Reforms",
    "authors": "Hoang Dao",
    "date": "2026-11",
@@ -392,8 +399,8 @@ window.SITE = {
     "label": "Working paper (PDF)"
    },
    "sub": {
-    "j": "Econometrica",
-    "d": "2026-11-13"
+    "j": "Spatial Economic Analysis",
+    "d": "2026-11-25"
    }
   },
   {
@@ -414,7 +421,7 @@ window.SITE = {
    "date": "2026-11",
    "jel": "H77, Q53, Q58, R11, O13",
    "keywords": "fiscal federalism; jurisdictional mergers; transboundary pollution; crop and forest fires; enforcement; Vietnam",
-   "abstract": "When a pollution externality crosses a jurisdictional border, the government that could stop it bears only part of the damage. I study what happens when the border itself disappears. On 1 July 2025 Vietnam merged 52 of its 63 provinces into 23, so that 31 former provincial borders became internal lines of a single province overnight while 103 others remained provincial borders. Using every VIIRS active-fire detection from 2012 through October 2026 on a grid of 5.5 km cells within 30 km of these borders, I compare the change in burning near versus far from borders that became internal with the same change at borders that did not. In the first dry season after the merger, fire detections within 10 km of former borders fell by 18 percent (Poisson coefficient −0.194, standard error 0.073) relative to this benchmark, and the share of cells with any dry-season fire fell by 5.2 percentage points. The decline is concentrated between 2.5 and 10 km of the old line, vanishes beyond 10 km and is twice as large on the side that hosts the new provincial capital. A model of provincial enforcement with cross-border damage and distance-dependent monitoring costs rationalizes all three patterns: merging internalizes the spillover, but moving the seat of government away dilutes enforcement on the absorbed side. The estimates survive alternative control groups, bandwidths, clustering schemes and spatial standard errors; they shrink by about one third once group-specific linear trends are allowed, which I report as the main caveat. Larger jurisdictions can buy cleaner air at their former edges, provided the new capital is not too far away."
+   "abstract": "When pollution crosses a jurisdictional border, the government that could stop it bears only part of the damage, and the textbook remedy is to enlarge the jurisdiction. I develop a spatial theory that prices this remedy. Provinces choose enforcement at every location, smoke disperses with an exponential kernel of reach λ, and monitoring costs rise with distance from the capital at rate γ. A merger gains an internalization term within one spillover reach of the old line and loses a dilution term wherever the capital moves away; both have closed forms. The welfare-maximizing capital sits on the former border, and merging two provinces pays if and only if each is narrower than an explicit threshold that grows with the square root of λ/γ, in one or two dimensions. With pooled budgets the near-versus-far triple difference identifies the internalization term alone, provided it is purged of trends tied to the change in distance to the capital, which the same model says will shift burning. I take the theory to Vietnam's 1 July 2025 consolidation, which turned 31 of 134 interprovincial borders into internal lines, using every VIIRS fire detection from 2012 to October 2026. The apparent pre-merger drift at newly internal borders turns out to be a remoteness trend: cells that the merger would later place far from a capital had been burning relatively more since 2021. Net of remoteness-by-year effects, the share of near-border cells with any dry-season fire fell by 5.4 percentage points (standard error 2.1) from 52.5 percent, with a flat pre-period, while the change in detection counts is imprecise. The data do not pin down how fast enforcement fades with distance, so the calibration reports both regimes: with centralized monitoring the merger loses on fire control in almost every province, and with deconcentrated ranger stations it gains in most of them when damage is large. The dividend of consolidation therefore hinges on whether enforcement follows the capital or the territory."
   },
   {
    "id": "upstream-dams",
@@ -424,7 +431,11 @@ window.SITE = {
    "date": "2026-11",
    "jel": "Q25, Q15, O13, F64, R11",
    "keywords": "transboundary externalities; dams; floods; agricultural intensification; Mekong; shift-share designs",
-   "abstract": "Between 2008 and 2018 China filled about 43 km³ of reservoir storage on the Lancang, the upper Mekong, a volume close to a tenth of the river’s annual flow at the Cambodian gauge of Kratiê. This paper estimates what that storage did to the 17 million people living at the other end of the river, in Viet Nam’s Mekong Delta. I build a commune-by-year panel for 1,614 delta communes from 1,110 MODIS composites, harmonized night lights, gridded population and natural-flow reconstructions, and I exploit the interaction between each commune’s baseline exposure to the mainstream flood pulse and the timing of Chinese storage. Upstream storage sharply reduced wet-season flooding in exposed communes; a commune at the 75th percentile of exposure lost about 13 percentage points of flooded area relative to one at the 25th. About half of this decline also appears across the border in Cambodia, where Viet Nam’s dike programme does not reach, and the fit of the model peaks at the actual commissioning dates. Farmers answered by planting a third rice crop: the triple-cropped share rose by 9 percentage points at the same exposure gap, while yields per crop did not move. Night lights and population show no robust response. A model in which the flood delivers free sediment and fish, while blocking a third season, rationalizes the pattern and implies that intensification roughly offset the lost flood services, so the delta’s net income loss is bounded well below the hydropower rents created upstream."
+   "abstract": "Between 2008 and 2018 China filled about 43 km³ of reservoir storage on the Lancang, the upper Mekong, a volume close to a tenth of the river’s annual flow at the Cambodian gauge of Kratiê. This paper estimates what that storage did to the 17 million people living at the other end of the river, in Viet Nam’s Mekong Delta. I build a commune-by-year panel for 1,614 delta communes from 1,110 MODIS composites, harmonized night lights, gridded population and natural-flow reconstructions, and I exploit the interaction between each commune’s baseline exposure to the mainstream flood pulse and the timing of Chinese storage. Upstream storage sharply reduced wet-season flooding in exposed communes; a commune at the 75th percentile of exposure lost about 13 percentage points of flooded area relative to one at the 25th. About half of this decline also appears across the border in Cambodia, where Viet Nam’s dike programme does not reach, and the fit of the model peaks at the actual commissioning dates. Farmers answered by planting a third rice crop: the triple-cropped share rose by 9 percentage points at the same exposure gap, while yields per crop did not move. Night lights and population show no robust response. A model in which the flood delivers free sediment and fish, while blocking a third season, rationalizes the pattern and implies that intensification roughly offset the lost flood services, so the delta’s net income loss is bounded well below the hydropower rents created upstream.",
+   "sub": {
+    "j": "World Development",
+    "d": "2026-11-19"
+   }
   },
   {
    "id": "graded-at-capital",
@@ -444,7 +455,7 @@ window.SITE = {
    "date": "2026-11",
    "jel": "H75, H77, I13, I18, O18, R50",
    "keywords": "jurisdiction size; provincial mergers; administrative distance; health insurance; hospital access; Google Trends; Vietnam",
-   "abstract": "On 1 July 2025 Vietnam merged 63 provinces into 34. Twenty-nine provincial capitals lost their status, yet no hospital moved. The reform therefore shifts the distance between residents and the administration of their health care while holding the physical distance to hospitals fixed. I measure this administrative shock with road travel times from 695 districts to every provincial general hospital, and I track health-seeking with monthly Google search intensity in each former province from January 2022 to October 2026. Within the same merged province and month, each additional hour of travel to the new seat raises searches for health insurance by about 25 percent (wild-bootstrap p = 0.002; randomization-inference p = 0.001), with flat pre-trends, a persistent effect through 2026, and no response of placebo queries net of general search activity. Searches for hospitals do not move on average, and the confidence interval implies that one hour of administrative distance is worth at most 4.3 minutes of extra travel to a hospital. In the mountain regions, though, hospital searches fall with administrative distance. A logit model of hospital choice with an administrative cost of care explains both patterns and turns the estimates into a welfare bound. Administrative consolidation can save money, but its cost lands on paperwork in remote places."
+   "abstract": "On 1 July 2025 Vietnam merged 63 provinces into 34. Twenty-nine provincial capitals lost their status and the offices that administer health insurance moved to the new seats, yet no hospital moved. The reform therefore raised the administrative burden of insurance for residents of the absorbed provinces while leaving their access to hospitals unchanged. I track behavior with Google search samples for each former province from January 2021 to October 2026, since Google still reports the old map, and I measure exposure with road travel times from 695 districts to every provincial seat. Within the same merged province and month, former provinces that lost the seat search 24 percent more for health insurance than the province that kept it (synthetic difference-in-differences: 27 percent). The response persists for sixteen months, holds in a second panel in which Google puts all provinces on one scale each month, survives triple differences against placebo and identity-card searches, is absent in placebo years, and points to the loss of the seat rather than the loss of the province's name: in seven mergers the absorbed province gave its name to the new unit, which lets me separate the two. The response grows with travel time to the new seat. Searches for hospitals do not move on average but fall with administrative distance in poorer and mountain provinces. A model in which residents handle insurance tasks in person or remotely, and only some can do so remotely, predicts both patterns and bounds the care cost: on average an hour of administrative distance is worth at most 2.0 minutes of travel to a hospital."
   },
   {
    "id": "crowding-or-contagion",
@@ -454,7 +465,11 @@ window.SITE = {
    "date": "2026-11",
    "jel": "I11, I18, C26, C36",
    "keywords": "hospital occupancy; crowding; contagion; queueing; mortality; instrumental variables; bounds; Mexico",
-   "abstract": "Studies that instrument hospital occupancy with influenza seasons find large effects of crowding on mortality, but an epidemic that fills a ward also infects the patients in it and the communities they come from. I build a queueing model of ward workload in which occupancy harms patients, hospitals turn patients away and discharge them early, and influenza is contagious, and derive what each instrument identifies. On 39.7 million discharges from Mexico’s Ministry of Health, the state-level influenza design gives 92 deaths per 1,000 admissions per unit of occupancy. Comparing patients from the same municipality and week admitted to different hospitals, and instrumenting with injury inflows from other municipalities, which cannot be contagious, gives 2.1 (s.e. 9.7) with all weeks and 6.7 (9.4) without holiday weeks; influenza inflows give 16.8 and 8.7. The model’s sign restrictions bound the crowding effect between 6.7 and 17 when unobserved sorting is no stronger than observed sorting. A worst-case bound that lets the patients turned away be anywhere in the risk distribution, and adds the deaths that early discharge could move out of hospital, gives [−21, 52]. An origin-level design that counts every registered death of a municipality’s residents finds no effect of crowding at their usual hospitals with the injury instrument, while the influenza instrument raises deaths at home, the mark of an epidemic rather than of full wards. An admission to a general hospital causes about 3 additional deaths per 1,000 admissions among other patients, against an own risk of 42."
+   "abstract": "Studies that instrument hospital occupancy with influenza seasons find large effects of crowding on mortality, but an epidemic that fills a ward also infects the patients in it and the communities they come from. I build a queueing model of ward workload in which occupancy harms patients, hospitals turn patients away and discharge them early, and influenza is contagious, and derive what each instrument identifies. On 39.7 million discharges from Mexico’s Ministry of Health, the state-level influenza design gives 92 deaths per 1,000 admissions per unit of occupancy. Comparing patients from the same municipality and week admitted to different hospitals, and instrumenting with injury inflows from other municipalities, which cannot be contagious, gives 2.1 (s.e. 9.7) with all weeks and 6.7 (9.4) without holiday weeks; influenza inflows give 16.8 and 8.7. The model’s sign restrictions bound the crowding effect between 6.7 and 17 when unobserved sorting is no stronger than observed sorting. A worst-case bound that lets the patients turned away be anywhere in the risk distribution, and adds the deaths that early discharge could move out of hospital, gives [−21, 52]. An origin-level design that counts every registered death of a municipality’s residents finds no effect of crowding at their usual hospitals with the injury instrument, while the influenza instrument raises deaths at home, the mark of an epidemic rather than of full wards. An admission to a general hospital causes about 3 additional deaths per 1,000 admissions among other patients, against an own risk of 42.",
+   "sub": {
+    "j": "Journal of Health Economics",
+    "d": "2026-11-23"
+   }
   },
   {
    "id": "displaced-patients",
@@ -466,8 +481,8 @@ window.SITE = {
    "keywords": "diversion ratios; hospital choice; referral systems; tiered health systems; COVID-19; Mexico",
    "abstract": "When a public hospital stops admitting patients, where do they go? I measure diversion ratios in the hospitals of Mexico’s Ministry of Health (SSA) with two designs on 39.7 million discharges. The first uses the official designation of 127 SSA hospitals for COVID-19 care in the Red IRAG network by 15 April 2020, which was fixed before any 2020 admissions were observed. Exposure is the share of a municipality’s 2019 admissions at designated hospitals. In a municipality event study with predetermined controls and state-by-month effects, 49% of the non-COVID admissions lost at designated hospitals moved to other general hospitals (90% wild-bootstrap interval 32–67), 19% to community hospitals (9–33), 1% to specialty hospitals (−10 to 13), and 31% left the SSA network (1–54). A conditional logit with hospital fixed effects and distance, fitted to 2019 choices, predicts that 38–46% of the patients who stayed in the network would go to specialty hospitals, with or without tier nests; the realised share is 1%, and every benchmark is rejected at p &lt; 0.001. Specialty hospitals had room: their occupancy fell from 0.68 to 0.55. Closing them to displaced patients in the same model reproduces the realised split between general and community hospitals (68:32 predicted, 72:28 realised, p = 0.82), which points to referral gatekeeping rather than geography or capacity. A triple difference by diagnosis shows that the outside share comes from urgent conditions and deliveries, not from deferred elective care, and state-level sectoral data are consistent with social-security hospitals absorbing much of it. Eleven hospital openings in normal years, with catchments defined by distance, give the same answer: 56% of a new hospital’s patients came from general hospitals and almost none from specialty hospitals.",
    "sub": {
-    "j": "American Journal of Health Economics",
-    "d": "2026-11-14"
+    "j": "Health Economics",
+    "d": "2026-11-16"
    }
   },
   {
@@ -478,24 +493,24 @@ window.SITE = {
    "date": "2026-11",
    "jel": "D72, D74, G01, G33, N22, N52, P16",
    "keywords": "fire sales; financial crises; elite capture; crisis resolution; political instability; Great Depression; farm foreclosures",
-   "abstract": "In a crisis, owners who need cash sell productive assets to those who have it. With a new county panel for the American farm crisis of the 1930s, I find that, between neighbouring counties on opposite sides of a state line, more indebted owners lost title (owner-operators fell by 1.4% per standard deviation of debt) and that the first buyer at a forced sale was usually the creditor. I embed this fire-sale channel, estimated from the neighbouring-county slopes and the size of the crisis fire sale, in a model in which captured states tilt crisis relief toward incumbents and accumulated grievance raises the hazard of successful regime-change challenges. Relief that reaches illiquid owners before they must sell lowers the probability of a successful challenge within a century by 2.2 percentage points at the estimate, and by 0.4 to 6.2 points across the robust set of the fire-sale parameter, which the size of the fire sale bounds away from the point where the mechanism vanishes. Left to choose its relief rule, a captured regime rarely adopts such relief, so it works only as a rule fixed in advance.",
+   "abstract": "Why do states that could prevent crisis fire sales so rarely do so? Two answers call for different remedies: a regime that cannot commit to relief it would like to promise, and a regime that is better off without it. In a model where captured states tilt relief toward incumbents and the hazard of a regime-change challenge comes from a coordination game, a relief rule is worth something to the regime only through challengers' expectations, and I derive the threshold that this channel must clear. Disciplined by a new 48-state panel of the 1930s American farm crisis, in which foreclosures scaled with pre-crisis mortgage debt and most forced-sale buyers were creditors and non-farmers, the estimated model implies that a pre-emptive liquidity shield lowers the century risk of a successful challenge by about 2 percentage points, that a captured regime adopts it only after concentration has already risen, and that it would bind itself only if a credible rule cut the calm-time odds of a challenge by a fifth or more. The threshold turns a constitutional question into one estimable number, which any shock to beliefs about the next resolution bounds from below; calm-time adoptions of deposit insurance place the effect above it, but too imprecisely to rule out a pure conflict of interest.",
    "sub": {
-    "j": "Public Choice",
-    "d": "2026-11-13"
+    "j": "Journal of Institutional Economics",
+    "d": "2026-11-23"
    }
   },
   {
    "id": "lights-out",
    "group": "clim",
-   "title": "Lights Out: What Markets Pay When Mandatory Emissions Disclosure Is Switched Off",
+   "title": "How Much Does Court News Move Climate Litigation Risk? Equity Bounds for US Fossil-Fuel Producers",
    "authors": "Hoang Dao, Hoang-Anh Nguyen",
    "date": "2026-11",
    "jel": "G14, G18, Q54, Q58, M48, K32",
    "keywords": "mandatory disclosure; greenhouse gas reporting; regulatory risk; event study; carbon pricing; deregulation",
-   "abstract": "On 12 September 2025 the US Environmental Protection Agency proposed to end the Greenhouse Gas Reporting Program, the facility-level emissions census that roughly 8,000 large sources had filed since 2010. We use the proposal and three related announcements to measure what mandatory emissions disclosure is worth to listed firms. Matching 3,327 parent companies to 311 listed issuers, we find that non-utility reporters earned 1.16 percentage points more than same-industry non-reporters over three trading days, and 0.32 points more per log point of reported emissions per dollar of assets. Placebo-day randomization inference and stacking across announcements confirm the result (stacked p = 0.002). The gain is about 250 times the present value of the compliance costs a median reporter would save. Utilities moved the opposite way. Emissions that remain public through other programs are priced exactly like emissions that would vanish, and the response does not scale with how much new information the reports contained. A simple model with four channels (compliance cost, public scrutiny, investor learning and the regulatory option value of federal data) shows that only the last fits this pattern. Mandatory disclosure appears to be valued less as information than as the foundation on which future carbon regulation would be built.",
+   "abstract": "About three dozen US governments are suing fossil-fuel producers for climate damages, and in 2025 and 2026 the United States moved to end its facility-level greenhouse gas census and rescinded the endangerment finding behind federal climate regulation. We use these shocks to bound what equity markets pay for climate tort liability and for mandatory emissions disclosure. The core design is an out-of-sample test on ten court rulings and federal litigation actions whose returns were not analysed when the hypothesis, signs, exposure index and statistic were fixed; inference compares every statistic with its distribution on 306 ordinary trading days and reports a minimum detectable effect for every null. Firms with high litigation exposure do not move in the direction the news implies (placebo p = 0.51), under value weights, on appellate and Supreme Court rulings alone, without the sign coding, and in all but 78 of 1,023 alternative codings. The revaluation of the 599 billion dollars of named-defendant equity lies within -5.0 to +2.7 billion dollars per ruling: in a model where all suits share one doctrinal state, no ruling moved the market's belief that claims of Multnomah County's size are viable by more than 0.27 percentage points. Filings, which do not depend on doctrinal surprise, leave no trace either: on 25 dates from 2017 to 2024, named defendants moved -0.13 points relative to energy peers (p = 0.67). Announcements of the disclosure repeal also leave no trace relative to other deregulatory news (0.24 points, MDE 1.2), although a cumulative gain of a few percent priced from the 2024 election onward cannot be separated from a general deregulation premium. Shareholders assign US climate tort liability little value.",
    "sub": {
-    "j": "Environmental and Resource Economics",
-    "d": "2026-11-13"
+    "j": "Resources Policy",
+    "d": "2026-11-30"
    }
   },
   {
@@ -534,17 +549,25 @@ window.SITE = {
    "date": "2026-11",
    "jel": "D82, L15, Q54, Q58, G14",
    "keywords": "voluntary carbon market; certification; quality labels; carbon offsets; Core Carbon Principles; event study",
-   "abstract": "Can a third-party quality label revive a market for lemons? Starting in June 2024 the Integrity Council for the Voluntary Carbon Market (ICVCM) graded the methodologies behind voluntary carbon credits, granting its Core Carbon Principles (CCP) label to some methodology versions and denying it to others. Because the label applied to credits already sitting in registry accounts, each decision changed public information about an existing stock without touching the credits themselves. I assemble transaction-level registry data covering 3,936 projects and 585 million retired tonnes from January 2021 to August 2026 and compare credits under approved, rejected and never-assessed methodologies around the decision dates. Approval raised monthly retirements of approved credits by 0.51 log points in the preferred imputation estimator that allows group-specific pre-trends (0.78 without trends), an effect that builds over two years and also shows up in issuance. Rejection of grid-connected renewable energy, which covered roughly a third of the market, lowered retirements by a smaller 0.11 to 0.25 log points, concentrated among small projects and fresh vintages, and left aggregate volumes largely intact; the March 2025 cookstove rulings produced no detectable response. A Bayesian certification model rationalizes the asymmetry: buyers move on news, a widely expected rejection carries little of it, and the clienteles left holding low-reputation credits are the least sensitive to reputation. The label works as an information device, but mostly on the upside."
+   "abstract": "Can a third-party quality label revive a market for lemons? Starting in June 2024 the Integrity Council for the Voluntary Carbon Market (ICVCM) graded the methodologies behind voluntary carbon credits, granting its Core Carbon Principles (CCP) label to some methodology versions and denying it to others. Because the label applied to credits already sitting in registry accounts, each decision changed public information about an existing stock without touching the credits themselves. I assemble transaction-level registry data covering 3,936 projects and 585 million retired tonnes from January 2021 to August 2026 and compare credits under approved, rejected and never-assessed methodologies around the decision dates. Approval raised monthly retirements of approved credits by 0.51 log points in the preferred imputation estimator that allows group-specific pre-trends (0.78 without trends), an effect that builds over two years and also shows up in issuance. Rejection of grid-connected renewable energy, which covered roughly a third of the market, lowered retirements by a smaller 0.11 to 0.25 log points, concentrated among small projects and fresh vintages, and left aggregate volumes largely intact; the March 2025 cookstove rulings produced no detectable response. A Bayesian certification model rationalizes the asymmetry: buyers move on news, a widely expected rejection carries little of it, and the clienteles left holding low-reputation credits are the least sensitive to reputation. The label works as an information device, but mostly on the upside.",
+   "sub": {
+    "j": "Business Strategy and the Environment",
+    "d": "2026-12-02"
+   }
   },
   {
    "id": "free-permits",
    "group": "clim",
-   "title": "Free Permits, Faint Plumes: Satellite Evidence on the First Year of Vietnam's Pilot Emissions Trading Scheme",
+   "title": "Rehearsal without abatement: satellite evidence that Viet Nam's pilot carbon market did not cut emissions before its first deadline",
    "authors": "Hoang Dao, Hoang-Anh Nguyen",
    "date": "2026-11",
    "jel": "Q52, Q54, Q58, L94, O13",
    "keywords": "emissions trading; carbon pricing; free allocation; satellite remote sensing; Vietnam; difference-in-differences",
-   "abstract": "In February 2026 Vietnam handed 110 thermal power plants, steel mills and clinker kilns free, facility-specific greenhouse gas quotas worth about 2.6 billion US dollars at the price later observed on its new carbon exchange. I ask whether this pilot emissions trading scheme changed what the covered plants emit in its first compliance year. Because verified inventories are not due until December 2027, I measure behaviour from orbit: daily TROPOMI nitrogen dioxide retrievals over 128 large point sources between January 2019 and October 2026, compared against plants of the same technology that the selection rules left out. Covered plumes did not dim. The preferred difference-in-differences estimate of the change in the log plume-to-background ratio is −0.022 (standard error 0.016), the event study is flat before and after allocation, and imputation, randomization-inference and placebo-date exercises all point to zero. Translating column changes into emissions, the estimates rule out reductions larger than roughly 13 percent at conventional confidence. Equity markets agree: a long-short portfolio of listed covered firms earns no abnormal return around six regulatory milestones once inference accounts for common shocks. A model of intensity-based free allocation with centralized dispatch, a 30 percent offset allowance, banking and a distant compliance date explains the silence: the effective marginal price of a tonne in 2026 was a small fraction of the posted $5. The results suggest that the pilot’s binding constraint is credibility and price formation, not coverage."
+   "abstract": "In February 2026 Vietnam handed 110 thermal power plants, steel mills and clinker kilns free, facility-specific greenhouse gas quotas worth about 2.6 billion US dollars at the price later observed on its new carbon exchange. I ask whether this pilot emissions trading scheme changed what the covered plants emit in its first compliance year. Because verified inventories are not due until December 2027, I measure behaviour from orbit: daily TROPOMI nitrogen dioxide retrievals over 128 large point sources between January 2019 and October 2026, compared against plants of the same technology that the selection rules left out. Covered plumes did not dim. The preferred difference-in-differences estimate of the change in the log plume-to-background ratio is −0.022 (standard error 0.016), the event study is flat before and after allocation, and imputation, randomization-inference and placebo-date exercises all point to zero. Translating column changes into emissions, the estimates rule out reductions larger than roughly 13 percent at conventional confidence. Equity markets agree: a long-short portfolio of listed covered firms earns no abnormal return around six regulatory milestones once inference accounts for common shocks. A model of intensity-based free allocation with centralized dispatch, a 30 percent offset allowance, banking and a distant compliance date explains the silence: the effective marginal price of a tonne in 2026 was a small fraction of the posted $5. The results suggest that the pilot’s binding constraint is credibility and price formation, not coverage.",
+   "sub": {
+    "j": "Environmental Science and Policy",
+    "d": "2026-12-02"
+   }
   },
   {
    "id": "thresholds-without-teeth",
@@ -554,7 +577,217 @@ window.SITE = {
    "date": "2026-11",
    "jel": "G14, G18, K22, M48, Q54",
    "keywords": "mandatory disclosure; climate risk; greenhouse gas reporting; Scope 3; regulatory thresholds; event study; randomization inference",
-   "abstract": "California’s SB 253 and SB 261 require firms doing business in the state to disclose greenhouse gas emissions (revenue above $1 billion) and climate-related financial risk (revenue above $500 million). Both laws spent three years in court, and on November 9, 2026, the Ninth Circuit upheld Scope 1 and 2 reporting while enjoining Scope 3 reporting and SB 261. I use the two statutory revenue cutoffs and ten dated legal and regulatory events, including that ruling, to measure how much investors think these mandates are worth. The design compares listed firms just above and just below each cutoff on the same event day, and it judges every event-day estimate against the same regression run on 295 ordinary trading days. Pooled across nine events and signed by the direction of the news, the discontinuity in two-day abnormal returns is 0.05 percentage points at the $1 billion cutoff, with a 95% interval of −0.27 to 0.36 points in the widest design. Single-event estimates that look significant under industry-clustered standard errors do not survive the placebo benchmark: on non-event days those standard errors reject a true zero about twice as often as their nominal 5% level. Coverage also leaves no visible trace elsewhere. There is no bunching of revenue below either cutoff, no jump in the share of firms that name the statutes in their filings, and no differential change in emissions language in annual reports. The evidence fits a model in which investors treat coverage as a smooth function of size, or in which the private costs and benefits of disclosure roughly offset at the margin. Either reading puts a tight ceiling on the firm-value stakes that both sides of the litigation have claimed."
+   "abstract": "A size threshold identifies nothing when coverage also depends on a legal fact that outsiders cannot observe. California’s SB 253, which requires firms with more than $1 billion in revenue that do business in the state to report their emissions, shows the problem: the regulator’s own designation rises by only 9 points at the cutoff (first-stage F = 1.3). I show that the regulator’s administrative list of reporting entities restores the first stage when it is combined with the cutoff (80 points, F = 159), and that it misleads when used as the treatment. Over eight enforcement events, the restored design bounds the market value of coverage at −1.02 to 0.48 percentage points of firm value per event, which rules out losses above about 1% per event but not compliance costs of the size the regulator and business groups estimated. Evaluations of size-based mandates should treat a regulator’s list as an instrument, not as a treatment."
+  },
+  {
+   "id": "informative-nulls",
+   "group": "metrics",
+   "title": "Informative Nulls with Count Data: Exact Equivalence Tests for Poisson Difference-in-Differences with Few Treated Clusters",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "count data; equivalence testing; few treated clusters; DiD",
+   "abstract": "Showing that a policy had no large effect on a count outcome calls for an equivalence test, and count panels built on states or regions usually have few treated clusters. I prove that binomial thinning, paired with a cluster log-ratio statistic, yields an equivalence test for multiplicative effects that is exact in finite samples for sharp alternatives under a randomized design. Thinning turns each hypothesized effect into a sharp null for any mixed Poisson model; a coupling argument makes the randomization p-value monotone in the true effect, so two boundary tests control size over the whole composite null; and the bound is attained, so it cannot be improved. With a fixed thinning scale the test inverts to a confidence interval for every data set. In simulations with 40 clusters it keeps size for three to twenty treated clusters, while Wald tests on log(1+y) reject in up to 35 percent of samples. In the castle-doctrine panel the test rules out burglary reductions of 5 percent or more (p &lt; 0.001).",
+   "sub": {
+    "j": "Econometric Reviews",
+    "d": "2026-11-24"
+   }
+  },
+  {
+   "id": "bounding-ai-crutch",
+   "group": "edu",
+   "title": "Bounding the Generative-AI Crutch with Exam Stakes: Evidence from Vietnam",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "",
+   "abstract": "Classroom trials find that students who practise with an unrestricted chatbot do worse once it is taken away. I ask whether this crutch effect appears at population scale, using the proctored, device-free Literature essay in Vietnam's national school-leaving examination (4.76 million track candidates in 2020 to 2024, with 2017 to 2019 and 2025 as checks) and province-level ChatGPT search intensity. Because essays are marked by provincial boards, identification comes from candidates in the same province and year who face different stakes in the essay. A model in which exposure governs access while adoption is chosen implies that, when the two tracks put similar weight on essay homework, this stakes gradient is non-positive whether the tool erodes skill or builds it; I also state when the sign can flip and give a within-track version that needs no such assumption. The gradient is 0.0024 SD per SD of exposure (s.e. 0.0050); honest difference-in-differences bounds stay within [−0.022, 0.019] SD when post-period violations are as large as the largest pre-period change. Every exposure coding and a synthetic difference-in-differences rejects losses larger than 0.015 SD per SD in one-sided tests at the 5 percent level (the primary specification at 0.03 percent), and weak-instrument-robust inference using 2021 broadband infrastructure rejects losses larger than 0.005 SD. The few negative subgroup estimates are below 0.01 SD per SD. The bounds exclude a trial-sized penalty unless adoption barely responds to stakes or search intensity barely tracks use, two quantities the paper cannot observe. Fixed-cutoff grade outcomes, by contrast, show spurious effects under national grading drift.",
+   "sub": {
+    "j": "Economic Analysis and Policy",
+    "d": "2026-11-29"
+   }
+  },
+  {
+   "id": "translation-trade",
+   "group": "fin",
+   "title": "Does Translation Pay? Free Machine Translation and the Language Barrier in World Trade, 1996–2024",
+   "authors": "Hoang Dao",
+   "date": "2026-12",
+   "jel": "",
+   "keywords": "machine translation; language barriers; gravity; staggered DiD",
+   "abstract": "Free machine translation reached most of the world's languages between 2006 and 2022 in announced waves, and because translation runs through English, each country gained it with different partners in different years. I use the launch dates of 70 languages and product-level trade among 223 economies from 1996 to 2024 to ask whether cheaper translation raised trade between countries that do not share a language. It did not. Bilateral exports do not respond in two-way or cohort-robust Poisson estimates, and the bounds imply that translation removed at most a third of the common-language premium measured in the same data (two-thirds under language-level inference), or cut the fixed cost of entering a partner's market by at most 7 to 14 percent. A heterogeneous-firm model predicts that translation should matter most for differentiated goods, but the within-pair shift towards differentiated products that appears with pair trends does not survive language-level inference or a Poisson model of counts, and it reflects a decline in commodity trade that began before translation arrived. A second experiment, Google's 2016–2017 switch to neural translation, raised quality for its first wave of languages without raising their trade. Translation explains little of the trade premium that a shared language confers.",
+   "sub": {
+    "j": "Review of World Economics",
+    "d": "2026-12-03"
+   }
+  },
+  {
+   "id": "say-something-breach",
+   "group": "media",
+   "title": "Say Something, but What? Apologies, Alibis and Verifiable Harm in Data-Breach Notices",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "crisis communication; apology vs denial; data breaches; text as data",
+   "abstract": "When an organisation loses personal data it must write to the people affected, and the letter usually apologises, reassures them that there is “no evidence” of misuse, or says it writes “out of an abundance of caution”. Which of these sentences do the lawyers who draft such letters remove once the stolen data appear on a ransomware leak site? We code 2,293 letters filed with the California Attorney General in 2023 to 2026 with published word rules, recover the counsel templates behind them, add breach size from Indiana and Oregon registers and link each letter to leak-site archives. A model of delegated drafting shows that the edits reveal what drafters fear: a drafter who fears falsification cuts the claim of no evidence, and one who treats an apology as an admission cuts the apology. The apology is what goes. Within templates it falls by 8.3 percentage points after a posting more than 30 days before the letter and not after more recent postings; among organisations whose data were all eventually posted, which holds ransom non-payment fixed, letters sent after the posting apologise 16 points less often than letters sent before it (randomisation p = 0.009). The claim of no evidence falls across breaches but not in that comparison, where its interval excludes declines above 9 points, so its decline most likely reflects which breaches get posted rather than editing; criminal framing does not rise in place of the apology. Class-action recruitment rises with postings and size but not detectably with any sentence.",
+   "sub": {
+    "j": "International Journal of Business Communication",
+    "d": "2026-11-30"
+   }
+  },
+  {
+   "id": "vanishing-threat",
+   "group": "io",
+   "title": "The Vanishing Threat: Southwest Airlines, Potential Competition and Legacy Airfares, 1993–2025",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "low-cost entry; entry threats; stacked DiD; airline fares",
+   "abstract": "Merger review treats Southwest Airlines' entry, and the threat of it, as a strong check on legacy carriers' fares. I ask whether that check has changed, using one stacked difference-in-differences design, held fixed across three decades, for all 570 Southwest route entries of 1995–2025 and every route it came to threaten, with DB1B fares and T-100 flights. In the second and third years after entry, legacy fares were 18 log points lower for entries in 1995–2000 and 6 to 8 points lower for entries in 2015–2019, with every window ended before the pandemic. Within the airport Southwest had just entered, the threat lowered legacy fares by 14 points before 2008 and by less than one point afterwards, at large and small airports alike, although threats turned into entry as often as before. The decline is a change in prices, not in ticket mix, exit or airport choice. A Bertrand–logit model predicts deeper cuts where legacy fares carry larger premiums, where legacy shares are larger and where the entrant is cheaper; these predictions hold route by route, including the predicted interaction of premium and share. Two forces lie behind the decline: Southwest moved to routes with smaller fare premiums and legacy shares, and legacy carriers gave up less of a given premium. After 2020 legacy carriers answered entry with flights rather than fares, filling them at unchanged loads. JetBlue's entries lowered legacy fares in every period. A maverick's discipline has a date attached, and public data can read it.",
+   "sub": {
+    "j": "Journal of Air Transport Management",
+    "d": "2026-11-25"
+   }
+  },
+  {
+   "id": "capability-bounded-ai",
+   "group": "edu",
+   "title": "Capability-Bounded Generative AI Did Not Erode Novice Programmers’ Skills",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "generative AI; skill formation; competitive programming; Codeforces",
+   "abstract": "Whether generative AI erodes the skills of the people who learn with it matters for digital platforms and for assessment. I study 188,539 new accounts on Codeforces, a programming platform where learner skill, problem difficulty and code-model strength share one Elo scale. From November 2022 to September 2024 the best public model solved novices’ practice problems but almost never problems rated 1300 or more, so solving those in timed rounds measures unassisted skill. Comparing novices with entrants beyond the model’s reach, full first-year exposure changed novices’ chance of reaching harder problems by 2.0 percentage points (95% interval -1.3 to 5.1; base 24.6%). Bounding contamination with published model success rates, the data rule out declines above 20% of the base, and the same pipeline recovers planted crutches. The same records detect assistance once reasoning models arrived. Capability frontiers tell platforms and assessors where AI-free measurement remains possible.",
+   "sub": {
+    "j": "Information Economics and Policy",
+    "d": "2026-11-30"
+   }
+  },
+  {
+   "id": "state-in-space",
+   "group": "pub",
+   "title": "The State in Space: Capitals Made and Unmade in Vietnam, Nigeria and Poland",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "",
+   "abstract": "",
+   "sub": {
+    "j": "Journal of Urban Economics",
+    "d": "2026-11-16"
+   }
+  },
+  {
+   "id": "one-shock",
+   "group": "metrics",
+   "title": "Inference with One Shock: Channel Paths, Non-Separable Transmission and the Effective Sample Size of Single-Path Designs",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "aggregate shocks; shift-share designs; factor models",
+   "abstract": "When an aggregate shock happens once, applied work interacts its time path with cross-sectional exposure and treats the resulting panel as if it held independent pieces of evidence. We separate two kinds of confounding that this practice merges: outcome-level shocks that hit units directly, and channel-level shocks that move the same aggregate channel as the treatment. Three results follow. First, when the shock reaches units through a non-separable transmission, such as a threshold that units cross at different channel states, the cross-section identifies the channel path against any low-rank outcome-level confounder, whatever its correlation with exposure; the proof rests on the linear independence of translates of any integrable density. Linear exposure designs are the small-sweep limit in which this separation disappears, and the strength of identification decays like a power of the range of channel states the data visit. Second, an information bottleneck: because the treatment affects outcomes only through the channel, no estimator using the panel can beat a regression with as many observations as there are periods. Third, a two-step estimator attains the bound and comes with a channel homogeneity test. In Mekong floodplain data, a cell-clustered t statistic of 26 becomes a channel estimate with t = -3.8 on 16 degrees of freedom, which a linear channel trend absorbs and which the homogeneity test flags as uneven across flood positions.",
+   "sub": {
+    "j": "Oxford Bulletin of Economics and Statistics",
+    "d": "2026-11-23"
+   }
+  },
+  {
+   "id": "laws-bite",
+   "group": "metrics",
+   "title": "When Do Laws Bite? Target and Non-Target Evidence on Four Legal Mandates from 73 Countries",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "negative controls; cohort designs dated by statutes; child-marriage laws; DHS and MICS",
+   "abstract": "Designs that date a law by its year of entry into force compare birth cohorts and read the difference as the effect of the law. Can the assumption behind them be tested country by country? I propose a test that computes, from cohorts too old to be bound, the drift of an outcome fixed in childhood, estimates the law's apparent effect from separate survey rounds, and permutes countries; it has exact size under stated conditions, and countries that never legislated enter it under placebo laws. For minimum-age-of-marriage laws in 82 countries, drift predicts the apparent effect on marriage before 18 (p = 0.002), as strongly among countries with no law as among reformers. Pooled placebo tests and randomization over reform dates rarely detect such drift in simulations on the panel. Where the cohort design reports an effect, drift of the measured size is enough to account for it.",
+   "sub": {
+    "j": "Journal of Applied Econometrics",
+    "d": "2026-11-24"
+   }
+  },
+  {
+   "id": "taxing-partly-own",
+   "group": "fin",
+   "title": "Taxing What You Partly Own: Commitment and the Sign of Trade Policy in Layered Supply Chains",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "",
+   "abstract": "",
+   "sub": {
+    "j": "The World Economy",
+    "d": "2026-11-25"
+   }
+  },
+  {
+   "id": "spurious-convergence",
+   "group": "metrics",
+   "title": "Spurious Spatial Convergence: The Night-Lights Sensor Change and Regional Difference-in-Differences",
+   "authors": "Hoang Dao",
+   "date": "2026-12",
+   "jel": "",
+   "keywords": "measurement error; night lights; DiD",
+   "abstract": "Satellite panels change instruments: DMSP gave way to VIIRS in 2014, MODIS fire counts to VIIRS, one product vintage to the next. I show that when such a switch falls near the treatment date, difference-in-differences picks up the treated-minus-control contrast of the gap between the two instruments, that pre-trend tests have no power against this bias, and that when the switch coincides with treatment the effect is not identified unless the two instruments overlap in some period. One overlap year suffices: a bridge that moves each unit's old readings to the new scale removes the bias, with an assumption that can be tested on the overlap itself. The most widely used harmonized night-lights series shows what is at stake. Against official output for 1,336 regions in 62 countries, the 2014 splice makes regions that were bright at baseline look 0.40 log points darker than dim regions in the same country (s.e. 0.05), while their GDP moves by 0.009; nine tenths of that divergence is already present in 2013, when both instruments read the same nights. A bridge built from the single public overlap year brings the estimate to -0.038 (s.e. 0.024), and the share of placebo designs that reject a zero effect at the switch falls from 78 to 13 percent, against 16 percent for output itself. A study whose panel crosses a sensor change should report the overlap gap contrast next to its pre-trend plot.",
+   "sub": {
+    "j": "Spatial Economic Analysis",
+    "d": "2026-12-01"
+   }
+  },
+  {
+   "id": "whose-leniency",
+   "group": "edu",
+   "title": "Whose Leniency? A Local Grading Norm at the Pass Mark That Outlived Its Boards",
+   "authors": "Hoang Dao",
+   "date": "2026-11",
+   "jel": "",
+   "keywords": "grader leniency; organisational norms; mergers; bunching on heaped grids",
+   "abstract": "When officials bend a rubric at a threshold, does the bending belong to the cases in front of them, to the office that handles the file, or to the people who do the work? I study the examiners who mark Vietnam's national high-school Literature essay, where anonymous scripts are graded by provincial boards and 5.0 is the pass mark. The scores of 9.6 million candidates from 2017 to 2026 give, for every board and year, the share of scripts missing just below the pass mark, measured with a contrast between neighbouring grid points that is zero in machine-scored subjects on the same grid and at essay marks with nothing at stake. About a fifth of the scripts expected at 4.75 are missing, and how many is a durable local trait: board effects from two halves of a nine-year panel have a correlation of 0.71, against -0.35 to 0.31 for 18 placebo contrasts, and the candidates a board serves explain little of them. The trait also passed a hard test. When 52 provincial boards were dissolved into 23 in 2025, a merged board's missing share in 2026 followed the norm its predecessors had held years earlier (slope 1.17, s.e. 0.37, permutation p=0.02), as it did in boards left untouched. Leniency at the threshold is a collective, local norm: the office does not set it, observable traits of the candidates explain little of it, and reorganising the offices did not reset it, so the mark a borderline script receives depends on where it is graded.",
+   "sub": {
+    "j": "Education Finance and Policy",
+    "d": "2026-11-25"
+   }
+  },
+  {
+   "id": "trade-routes",
+   "group": "fin",
+   "title": "Trade routes redrawn, seen from ports",
+   "authors": "Hoang Dao",
+   "date": "2026-12",
+   "jel": "",
+   "keywords": "",
+   "abstract": "Does shared infrastructure split when trade does? I link UNCTAD's bilateral liner connectivity index to trade and United Nations voting for 5,771 country pairs. From 2012 to 2014 to 2022 to 2024, trade between opposing voting blocs fell by 15.6 log points relative to other pairs, while their connectivity changed by 0.1 percent, ruling out declines above 0.8 percent. A shift-share instrument built from world demand for each pair's products gives an elasticity of connectivity with respect to trade whose interval excludes any positive value. Because services pool many pairs' cargo, the network ignores bilateral demand and breaks only under exclusion: connectivity fell where sanctions barred ships, by 7 percent between Russia and sanctioning countries. In a quantitative trade model, a split of that size between all blocs would cost 0.05 percent of world income, two-fifths of the cost of the trade split itself.",
+   "sub": {
+    "j": "Maritime Economics & Logistics",
+    "d": "2026-12-02"
+   }
+  },
+  {
+   "id": "unblockable-ads",
+   "group": "media",
+   "title": "Unblockable but Skipped: Viewers Jump Over the Ads Inside YouTube Videos",
+   "authors": "Hoang Dao",
+   "date": "2026-12",
+   "jel": "",
+   "keywords": "",
+   "abstract": "Ad blockers cannot remove sponsor reads, the advertisements creators speak inside their own videos. Do viewers watch them? I align YouTube's audience heatmaps for 69,175 sponsored videos with crowd-sourced timestamps marking where each read begins and ends. In 33.0 percent of videos the most replayed moment of the entire video falls in the 30 seconds after the read ends, against 1.3 percent for an equal window a minute later. The pattern is strongest for reads marked within minutes of upload, before any heatmap existed to guide the marking, and it is absent after chapter breaks and weak after unpaid segments. Lower play inside the read implies that at least one viewer in seven skips it, more for longer reads, and almost all of them do so by hand rather than with the extension built for the purpose.",
+   "sub": {
+    "j": "Telecommunications Policy",
+    "d": "2026-12-03"
+   }
+  },
+  {
+   "id": "lost-instruction",
+   "group": "edu",
+   "title": "Lost Instruction, Not the Pandemic: Remote Schooling and Persistent Learning Loss in Vietnam",
+   "authors": "Hoang Dao, Viet Anh Nguyen",
+   "date": "2026-12",
+   "jel": "",
+   "keywords": "school closures; out-of-school placebo; dose-response; English version of Articles Nov 2026 #35; PSIDT2026.1-CB-02",
+   "abstract": "A centrally imposed lockdown moved 19 southern Vietnamese provinces to remote schooling for most of the first semester of 2021-22. Using 7.07 million national graduation-exam records from 2017 to 2024, ranked against a fixed reference distribution, we find that exposed cohorts lost 0.09 standard deviations, with larger losses among weaker students and no recovery three cohorts later. The evidence points to lost instruction rather than the pandemic itself. Already-graduated candidates who lived through the same lockdown out of school did not lose ground, so within the same province and year the gap between enrolled students and graduates widened by 4.0 percentile points. Losses also rise with the December 2021 remote-schooling dose across all 63 provinces, including those with few COVID-19 deaths, and do not rise with local mortality. Shorter closures and catch-up teaching for weak students are the levers that follow.",
+   "sub": {
+    "j": "International Journal of Educational Development",
+    "d": "2026-12-03"
+   }
   }
  ],
  "groups": {
@@ -565,6 +798,10 @@ window.SITE = {
   "pub": {
    "en": "Public economics and state reorganization",
    "vi": "Kinh tế công và tổ chức bộ máy nhà nước"
+  },
+  "metrics": {
+   "en": "Econometric methods",
+   "vi": "Phương pháp kinh tế lượng"
   },
   "env": {
    "en": "Environmental, agricultural and energy economics",
