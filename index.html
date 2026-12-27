@@ -202,7 +202,30 @@ details.field[open] .fname::before{content:"−"}
 .fprev{grid-column:1/-1;font-size:.88rem;color:var(--muted);padding-left:1.5em}
 details.field[open] .fprev{display:none}
 .fbody{padding:0 22px 6px 26px;background:#fff}
-.paper{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:140px 1fr;gap:22px}
+.paper{border-top:1px solid var(--line);padding:16px 0;display:block}
+.paper h3{font-size:1.05rem}
+.badge{display:inline-block;font:700 .66rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:6px;vertical-align:1px}
+.badge.rv{background:var(--g-gold);color:#241b05}
+.badge.wp{background:var(--mist);color:var(--muted);border:1px solid var(--line)}
+.pstat{font-size:.84rem;color:var(--muted);margin:2px 0 6px}
+.pstat i{color:var(--ink)}
+.rtools{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;margin:6px 0 10px}
+.rtools input,.rtools select{font:500 .95rem var(--f-body);padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.rtools select{width:auto;max-width:100%}
+.rcount{font-size:.88rem;color:var(--muted);margin:4px 0 16px}
+.urlist{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.urlist li{display:grid;grid-template-columns:96px 1fr;gap:4px 16px;padding:12px 18px;border-top:1px solid var(--line);background:#fff}
+.urlist li:first-child{border-top:0}
+.urlist .ud{font-size:.8rem;color:var(--gold-d);font-weight:600;font-variant-numeric:tabular-nums;padding-top:2px}
+.urlist a{color:var(--ink);text-decoration:none;font-weight:600}
+.urlist a:hover{color:var(--gold-d)}
+.urlist .uj{grid-column:2;font-size:.85rem;color:var(--muted)}
+.urlist .uj i{color:var(--graphite)}
+.more{margin:12px 0 4px}
+.rstats{display:flex;gap:28px;flex-wrap:wrap;margin:0 0 26px}
+.rstats div{display:grid}.rstats b{font:800 1.8rem var(--f-head);color:var(--ink)}.rstats span{font-size:.82rem;color:var(--muted)}
+.paper mark{background:var(--gold-l);color:inherit;padding:0 1px;border-radius:2px}
+@media (max-width:640px){.rtools{grid-template-columns:1fr}.urlist li{grid-template-columns:1fr}.urlist .uj{grid-column:1}}
 .paper .side{font-size:.8rem;color:var(--muted);display:grid;gap:4px;align-content:start}
 .paper h3{font-size:1.12rem;font-weight:700;color:var(--ink);margin-bottom:4px}
 .paper .auth{font-size:.93rem;margin:0 0 8px;color:var(--muted)}
@@ -400,10 +423,10 @@ const T={
    `I am an Applied Microeconomist. My research interests include Urban and Transportation Economics, with empirical applications of choice models usually employed in Applied Industrial Organization. Lately my work has spread to Digital, Environmental, Health and Education Economics, and to coffee, airlines and craft villages. You can read more about my research <a href="#research">here</a>.`,
    `My teaching interests include everything Micro or Applied Micro. My favorites so far are Urban Econ, Health Econ, Digital Econ, Public Econ, and Applied Econometrics, for their rigor and applicability. I try to keep all of my classes fun, intriguing, and hands on whenever possible. I have also written textbooks for most of them: see my <a href="#books">books</a>, or find out more about my teaching <a href="#teaching">here</a>.`,
    `I also founded GAEA Academy and the Young Scholars Initiative (YSI) to support young researchers in Vietnam, and I build apps for learners and researchers, from Buddy (language and exam prep) to Research Companion. Check out my <a href="#projects">apps</a>, and my blog <a href="#blog">Ceteris Paribus, Mostly</a>, where the internet's latest obsession gets an economist's sarcastic once-over.`],
-  cvBtn:"CV",coursesBtn:"Courses",contactBtn:"Contact me",statPapers:"working papers in 2026",statBooks:"books",statPosts:"blog posts and counting",statAreas:"research fields",chartCap:"Figure 1. Market for this blog. Equilibrium reached at roughly one coffee per post.",
+  cvBtn:"CV",coursesBtn:"Courses",contactBtn:"Contact me",statPapers:"papers in 2026",statReview:"under review at journals",statBooks:"books",statPosts:"blog posts and counting",statAreas:"research fields",chartCap:"Figure 1. Market for this blog. Equilibrium reached at roughly one coffee per post.",
   latest:"Latest from the blog",allPosts:"All posts",myBooks:"My books",allBooks:"All books",areas:"Research areas",allResearch:"All research",things:"Apps I built",allProjects:"All apps",
   papersN:n=>n+(n===1?" paper":" papers"),
-  resLede:n=>`${n} manuscripts from 2026, grouped by field and sorted by title. Open a field, open an abstract, and request any full paper.`,
+  resLede:(n,r,f)=>`${n} papers across ${f} fields. ${r} are under review at journals right now; the rest are working papers. Search by title, co-author, journal or keyword, or browse by field, and request any full paper.`,urHead:"Under review now",urSub:"Newest submission first.",browse:"Browse all papers",searchPh:"Search titles, co-authors, journals, keywords…",allFields:"All fields",stAll:"All",stRev:"Under review",stWp:"Working papers",underReview:"Under review",workingPaper:"Working paper",showAll:n=>`Show all ${n}`,showing:(k,n)=>k===n?`${n} papers`:`${k} of ${n} papers`,noRes:"No paper matches. Try fewer words.",fieldsN:n=>n+" fields",
   expand:"Expand all fields",collapse:"Collapse all",abstract:"Abstract",request:"Request paper",keywords:"Keywords",jel:"JEL",earlier:"Earlier working papers",grants:"Grants and funded projects",
   booksLede:"Textbooks for the courses I teach, plus one book for everyone who hears economics on the news.",
   textbooks:"Textbooks",trade:"Trade books",reqBook:"Request a copy",notify:"Get notified",
@@ -427,10 +450,10 @@ const T={
    `Tôi là nhà kinh tế học vi mô ứng dụng. Hướng nghiên cứu chính của tôi là kinh tế đô thị và giao thông, với các ứng dụng thực nghiệm của mô hình lựa chọn thường dùng trong tổ chức ngành. Gần đây công việc của tôi lan sang kinh tế số, môi trường, y tế và giáo dục, và cả cà phê, hàng không lẫn làng nghề. Xem thêm về nghiên cứu của tôi <a href="#research">tại đây</a>.`,
    `Tôi thích dạy mọi thứ thuộc vi mô và vi mô ứng dụng, nhất là kinh tế đô thị, kinh tế y tế, kinh tế số, kinh tế công và kinh tế lượng ứng dụng, vì chúng vừa chặt chẽ vừa thực tế. Tôi cố gắng để mọi lớp học đều vui, gợi tò mò và thực hành nhiều. Tôi cũng viết giáo trình cho hầu hết các môn này: xem <a href="#books">sách của tôi</a>, hoặc tìm hiểu thêm về <a href="#teaching">giảng dạy</a>.`,
    `Tôi sáng lập GAEA Academy và Sáng kiến Học giả Trẻ (YSI) để hỗ trợ các nhà nghiên cứu trẻ Việt Nam, và xây dựng các ứng dụng cho người học và nhà nghiên cứu, từ Buddy (ngoại ngữ, luyện thi) đến Research Companion. Ghé xem <a href="#projects">các ứng dụng</a> và blog <a href="#blog">Ceteris Paribus, Mostly</a>, nơi chuyện hot trên mạng được một nhà kinh tế soi bằng con mắt mỉa mai.`],
-  cvBtn:"Lý lịch",coursesBtn:"Giảng dạy",contactBtn:"Liên hệ",statPapers:"bài nghiên cứu năm 2026",statBooks:"cuốn sách",statPosts:"bài blog và còn nữa",statAreas:"lĩnh vực nghiên cứu",chartCap:"Hình 1. Thị trường của blog này. Cân bằng ở mức khoảng một ly cà phê mỗi bài.",
+  cvBtn:"Lý lịch",coursesBtn:"Giảng dạy",contactBtn:"Liên hệ",statPapers:"bài nghiên cứu năm 2026",statReview:"đang được tạp chí phản biện",statBooks:"cuốn sách",statPosts:"bài blog và còn nữa",statAreas:"lĩnh vực nghiên cứu",chartCap:"Hình 1. Thị trường của blog này. Cân bằng ở mức khoảng một ly cà phê mỗi bài.",
   latest:"Bài mới trên blog",allPosts:"Tất cả bài viết",myBooks:"Sách của tôi",allBooks:"Tất cả sách",areas:"Hướng nghiên cứu",allResearch:"Toàn bộ nghiên cứu",things:"Ứng dụng tôi xây dựng",allProjects:"Tất cả ứng dụng",
   papersN:n=>n+" bài",
-  resLede:n=>`${n} bản thảo năm 2026, xếp theo lĩnh vực và theo tên bài. Mở từng lĩnh vực, mở tóm tắt, và xin bản đầy đủ khi cần.`,
+  resLede:(n,r,f)=>`${n} bài nghiên cứu thuộc ${f} lĩnh vực. ${r} bài đang được tạp chí phản biện; các bài còn lại là bản thảo. Tìm theo tên bài, đồng tác giả, tạp chí hoặc từ khóa, hoặc duyệt theo lĩnh vực, và xin bản đầy đủ khi cần.`,urHead:"Đang được phản biện",urSub:"Bài nộp mới nhất ở trên cùng.",browse:"Tất cả bài nghiên cứu",searchPh:"Tìm theo tên bài, đồng tác giả, tạp chí, từ khóa…",allFields:"Tất cả lĩnh vực",stAll:"Tất cả",stRev:"Đang phản biện",stWp:"Bản thảo",underReview:"Đang phản biện",workingPaper:"Bản thảo",showAll:n=>`Xem cả ${n} bài`,showing:(k,n)=>k===n?`${n} bài`:`${k} / ${n} bài`,noRes:"Không có bài nào khớp. Thử bớt từ.",fieldsN:n=>n+" lĩnh vực",
   expand:"Mở tất cả",collapse:"Thu gọn",abstract:"Tóm tắt (tiếng Anh)",request:"Xin bản đầy đủ",keywords:"Từ khóa",jel:"JEL",earlier:"Các bài nghiên cứu trước",grants:"Đề tài và tài trợ",
   booksLede:"Giáo trình cho các môn tôi giảng dạy, cùng một cuốn sách cho tất cả những ai nghe thuật ngữ kinh tế trên bản tin mỗi ngày.",
   textbooks:"Giáo trình",trade:"Sách phổ thông",reqBook:"Xin bản sách",notify:"Nhận thông báo",
@@ -504,7 +527,7 @@ function featuredHTML(){const f=S.featured;return `<section class="feat" aria-la
   <ol class="journey" aria-label="${lang==='vi'?'Các bước':'Steps'}">${L(f.steps).map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
 </div></section>`;}
 function viewHome(){
-  const groups=Object.keys(S.groups).map(g=>({g,n:S.papers.filter(p=>p.group===g).length}));
+  const groups=Object.keys(S.groups).map(g=>({g,n:S.papers.filter(p=>p.group===g).length})).slice(0,9);
   return `<div class="banner hero-band" ${bannerStyle()}></div>
   <div class="wrap"><div class="hero">
     <div><div class="portrait"><img src="${IMG.profile}" alt="Portrait of Hoang Dao" width="403" height="423"></div>
@@ -512,7 +535,7 @@ function viewHome(){
     <div><div class="hero-title"><h1>Hoang Dao, <span class="phd">PhD</span></h1><p>${t('roles').join('<br>')}</p></div>
       <div class="welcome">${t('welcome').map(p=>`<p>${p}</p>`).join('')}</div></div>
   </div>
-  <div class="stats"><div class="stat"><b>${S.papers.length}</b><span>${t('statPapers')}</span></div><div class="stat"><b>${S.books.length}</b><span>${t('statBooks')}</span></div><div class="stat"><b>${POSTS.length}</b><span>${t('statPosts')}</span></div><div class="stat"><b>${Object.keys(S.groups).length}</b><span>${t('statAreas')}</span></div></div>
+  <div class="stats"><div class="stat"><b>${S.papers.length}</b><span>${t('statPapers')}</span></div><div class="stat"><b>${S.papers.filter(p=>p.sub).length}</b><span>${t('statReview')}</span></div><div class="stat"><b>${S.books.length}</b><span>${t('statBooks')}</span></div><div class="stat"><b>${POSTS.length}</b><span>${t('statPosts')}</span></div><div class="stat"><b>${Object.keys(S.groups).length}</b><span>${t('statAreas')}</span></div></div>
   </div>
   <div style="height:60px"></div>${featuredHTML()}
   <section class="sec alt"><div class="wrap"><div class="sec-head"><h2>${t('myBooks')}</h2><a href="#books">${t('allBooks')}</a></div>
@@ -520,20 +543,39 @@ function viewHome(){
   <section class="sec"><div class="wrap"><div class="sec-head"><h2>${t('latest')}</h2><a href="#blog">${t('allPosts')}</a></div>
     <div class="bloggrid">${chartHTML()}<div class="grid g2">${POSTS.slice(0,4).map(postCard).join('')}</div></div></div></section>
   <section class="sec alt"><div class="wrap"><div class="sec-head"><h2>${t('areas')}</h2><a href="#research">${t('allResearch')}</a></div>
-    <div class="grid g3">${groups.map(x=>`<a class="card" href="#research-${x.g}"><span class="kicker">${t('papersN')(x.n)}</span><h3>${esc(L(S.groups[x.g]))}</h3><p>${esc(S.papers.filter(p=>p.group===x.g).map(p=>p.title.split(/[?:]/)[0]).join(' · '))}</p></a>`).join('')}</div></div></section>
+    <div class="grid g3">${groups.map(x=>`<a class="card" href="#research-${x.g}"><span class="kicker">${t('papersN')(x.n)}</span><h3>${esc(L(S.groups[x.g]))}</h3><p>${esc(S.papers.filter(p=>p.group===x.g).slice(0,4).map(p=>p.title.split(/[?:]/)[0]).join(' · '))}</p></a>`).join('')}</div></div></section>
   <section class="sec"><div class="wrap"><div class="sec-head"><h2>${t('things')}</h2><a href="#projects">${t('allProjects')}</a></div>
     <div class="grid g3">${S.apps.slice(0,6).map(appCard).join('')}</div></div></section>`;
 }
-let resFilter='all';
-function paperHTML(p){return `<article class="paper" id="paper-${p.id}"><div class="side"><span>${esc(p.date)}</span>${p.jel?`<span>${t('jel')} ${esc(p.jel)}</span>`:''}</div><div>
-  <h3>${esc(p.title)}</h3><p class="auth">${esc(p.authors)}</p>${p.note?`<div class="note">${esc(p.note)}</div>`:''}${p.sub?`<div class="note">${t('submitted')} <i>${esc(p.sub.j)}</i>, ${lang==='vi'?p.sub.d.split('-').reverse().join('/'):new Date(p.sub.d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</div>`:''}
-  ${p.abstract?`<details class="abs-d"><summary>${t('abstract')}</summary><p class="abs">${p.abstract}</p>${p.keywords?`<p class="kw"><b>${t('keywords')}:</b> ${esc(p.keywords)}</p>`:''}</details>`:''}
-  <div class="btnrow" style="margin-top:10px"><button class="wbtn sm" data-req="${p.id}" type="button">${t('request')}</button>${p.extra?`<a class="wbtn sm ghost" href="${p.extra.url}">${esc(p.extra.label)} ↗</a>`:''}</div></div></article>`;}
+let resFilter='all',resQ='',resS='all';const resMore={};
+const fold=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
+S.papers.forEach(p=>{p._h=fold([p.title,p.authors,p.sub&&p.sub.j,p.keywords,p.abstract,L(S.groups[p.group])].join(' '));});
+function fmtD(d){return lang==='vi'?d.split('-').reverse().join('/'):new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});}
+function hl(txt,terms){let h=esc(txt);if(!terms.length)return h;terms.forEach(w=>{if(w.length<2)return;const re=new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig');h=h.replace(re,'<mark>$1</mark>');});return h;}
+function paperHTML(p,terms=[]){return `<article class="paper" id="paper-${p.id}">
+  <h3>${hl(p.title,terms)}</h3><p class="pstat">${p.sub?`<span class="badge rv">${t('underReview')}</span><i>${esc(p.sub.j)}</i> · ${fmtD(p.sub.d)}`:`<span class="badge wp">${t('workingPaper')}</span>`}${p.authors?` · ${hl(p.authors,terms)}`:''}</p>${p.note?`<div class="note">${esc(p.note)}</div>`:''}
+  ${p.abstract?`<details class="abs-d"><summary>${t('abstract')}</summary><p class="abs">${p.abstract}</p>${p.keywords?`<p class="kw"><b>${t('keywords')}:</b> ${esc(p.keywords)}</p>`:''}${p.jel?`<p class="kw"><b>${t('jel')}:</b> ${esc(p.jel)}</p>`:''}</details>`:''}
+  <div class="btnrow" style="margin-top:8px"><button class="wbtn sm" data-req="${p.id}" type="button">${t('request')}</button>${p.extra?`<a class="wbtn sm ghost" href="${p.extra.url}">${esc(p.extra.label)} ↗</a>`:''}</div></article>`;}
+function resMatches(){const terms=fold(resQ).split(/\s+/).filter(Boolean);
+  return {terms,list:S.papers.filter(p=>(resS==='all'||(resS==='r')===!!p.sub)&&(resFilter==='all'||p.group===resFilter)&&terms.every(w=>p._h.includes(w)))};}
+function fieldBody(g,ps,terms){const lim=resMore[g]?ps.length:30;return ps.slice(0,lim).map(p=>paperHTML(p,terms)).join('')+(ps.length>lim?`<div class="more"><button class="chip" type="button" data-more="${g}">${t('showAll')(ps.length)}</button></div>`:'');}
+function resList(){const {terms,list}=resMatches();const active=terms.length||resS!=='all'||resFilter!=='all';
+  const gs=Object.keys(S.groups).filter(g=>list.some(p=>p.group===g));
+  const cnt=`<p class="rcount" aria-live="polite">${list.length?t('showing')(list.length,S.papers.length):t('noRes')}</p>`;
+  return cnt+`<div class="fields">${gs.map(g=>{const ps=list.filter(p=>p.group===g);const open=active||resFilter===g;
+    return `<details class="field" id="field-${g}" data-g="${g}"${open?' open':''}><summary><span class="fname">${esc(L(S.groups[g]))}</span><span class="fcount">${t('papersN')(ps.length)}</span><span class="fprev">${esc(ps.slice(0,3).map(p=>p.title.split(/[?:]/)[0]).join(' · '))}</span></summary><div class="fbody">${open?fieldBody(g,ps,terms):''}</div></details>`;}).join('')}</div>`;}
+function refreshRes(){const el=document.getElementById('resList');if(el)el.innerHTML=resList();}
 function viewResearch(){
-  const fields=Object.keys(S.groups).map(g=>{const ps=S.papers.filter(p=>p.group===g);return `<details class="field" id="field-${g}"${resFilter===g?' open':''}><summary><span class="fname">${esc(L(S.groups[g]))}</span><span class="fcount">${t('papersN')(ps.length)}</span><span class="fprev">${esc(ps.map(p=>p.title.split(/[?:]/)[0]).join(' · '))}</span></summary><div class="fbody">${ps.map(paperHTML).join('')}</div></details>`;}).join('');
-  return pageHead('CV',t('research'),t('resLede')(S.papers.length))+`<section class="sec"><div class="wrap">
-    <div class="chips"><button class="chip" type="button" id="expandAll">${t('expand')}</button><button class="chip" type="button" id="collapseAll">${t('collapse')}</button></div>
-    <div class="fields">${fields}</div>
+  const ur=S.papers.filter(p=>p.sub).sort((a,b)=>b.sub.d.localeCompare(a.sub.d));const nf=Object.keys(S.groups).length;
+  const opt=Object.keys(S.groups).map(g=>`<option value="${g}"${resFilter===g?' selected':''}>${esc(L(S.groups[g]))} (${S.papers.filter(p=>p.group===g).length})</option>`).join('');
+  return pageHead('CV',t('research'),t('resLede')(S.papers.length,ur.length,nf))+`<section class="sec"><div class="wrap">
+    <div class="rstats"><div><b>${S.papers.length}</b><span>${t('papersN')(S.papers.length).replace(/^\d+\s/,'')}</span></div><div><b>${ur.length}</b><span>${t('stRev')}</span></div><div><b>${nf}</b><span>${t('fieldsN')(nf).replace(/^\d+\s/,'')}</span></div></div>
+    <h2 class="sub" style="margin-top:0">${t('urHead')} <span style="font-weight:400;font-size:1rem;color:var(--muted)">(${ur.length})</span></h2><p class="rcount">${t('urSub')}</p>
+    <ol class="urlist">${ur.map(p=>`<li><span class="ud">${fmtD(p.sub.d)}</span><a href="#research" data-paper="${p.id}">${esc(p.title)}</a><span class="uj"><i>${esc(p.sub.j)}</i>${p.authors?` · ${esc(p.authors)}`:''}</span></li>`).join('')}</ol>
+    <h2 class="sub" id="browse">${t('browse')}</h2>
+    <div class="rtools"><input id="rq" type="search" placeholder="${t('searchPh')}" value="${esc(resQ)}" aria-label="${t('searchPh')}"><select id="rf" aria-label="${t('allFields')}"><option value="all">${t('allFields')} (${S.papers.length})</option>${opt}</select></div>
+    <div class="chips" role="group">${[['all','stAll'],['r','stRev'],['w','stWp']].map(([k,l])=>`<button class="chip" type="button" data-st="${k}" aria-pressed="${resS===k}">${t(l)}</button>`).join('')}<button class="chip" type="button" id="expandAll">${t('expand')}</button><button class="chip" type="button" id="collapseAll">${t('collapse')}</button></div>
+    <div id="resList">${resList()}</div>
     <h2 class="sub">${t('earlier')}</h2><ul class="list">${S.earlier.map(x=>`<li><b>${esc(x.title)}</b> <span style="color:var(--muted)">(${esc(x.authors)})</span><br><span style="color:var(--muted)">${esc(L(x.note))}</span></li>`).join('')}</ul>
     <h2 class="sub">${t('grants')}</h2><ul class="list">${S.grants.map(x=>`<li>${esc(L(x))}</li>`).join('')}</ul></div></section>`;
 }
@@ -655,7 +697,7 @@ function route(){
   if(h==='home') html=viewHome();
   else if(h==='about') html=viewAbout();
   else if(h==='research'){resFilter='all';html=viewResearch();}
-  else if(h.startsWith('research-')){const g=h.slice(9);resFilter=S.groups[g]?g:'all';active='research';html=viewResearch();scrollTo='field-'+g;}
+  else if(h.startsWith('research-')){const g=h.slice(9);resFilter=S.groups[g]?g:'all';resQ='';resS='all';active='research';html=viewResearch();scrollTo='browse';}
   else if(h==='books') html=viewBooks();
   else if(h.startsWith('book-')){active='books';html=viewBooks();scrollTo=h;}
   else if(h==='projects') html=viewProjects();
@@ -679,6 +721,9 @@ window.addEventListener('hashchange',go);
 
 document.addEventListener('click',e=>{
   if(e.target.id==='expandAll'){document.querySelectorAll('details.field').forEach(d=>d.open=true);return;}
+  const st=e.target.closest('[data-st]'); if(st){resS=st.dataset.st;document.querySelectorAll('[data-st]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.st===resS));refreshRes();return;}
+  const mo=e.target.closest('[data-more]'); if(mo){resMore[mo.dataset.more]=1;const d=mo.closest('details');const {terms,list}=resMatches();d.querySelector('.fbody').innerHTML=fieldBody(d.dataset.g,list.filter(p=>p.group===d.dataset.g),terms);return;}
+  const pp=e.target.closest('[data-paper]'); if(pp){e.preventDefault();resQ='';resS='all';resFilter='all';const p=S.papers.find(x=>x.id===pp.dataset.paper);const q=document.getElementById('rq');if(q)q.value='';const f=document.getElementById('rf');if(f)f.value='all';document.querySelectorAll('[data-st]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.st==='all'));refreshRes();const d=document.getElementById('field-'+p.group);if(d){d.open=true;}const idx=S.papers.filter(x=>x.group===p.group).indexOf(p);if(idx>=30){resMore[p.group]=1;}fillField(d);const el=document.getElementById('paper-'+p.id);if(el){el.scrollIntoView({block:'center'});el.style.background='var(--mist)';setTimeout(()=>el.style.background='',1600);}return;}
   if(e.target.id==='collapseAll'){document.querySelectorAll('details.field').forEach(d=>d.open=false);return;}
   const j=e.target.closest('[data-jump]'); if(j){e.preventDefault();const el=document.getElementById(j.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return;}
   const c=e.target.closest('[data-cat]');
@@ -686,7 +731,10 @@ document.addEventListener('click',e=>{
   const r=e.target.closest('[data-req]'); if(r){const p=S.papers.find(x=>x.id===r.dataset.req);openReq('Paper request: '+p.title,t('reqTitle'),p.title);return;}
   const b=e.target.closest('[data-book]'); if(b){const k=S.books.find(x=>x.id===b.dataset.book);openReq((k.notify?'Book update: ':'Book copy request: ')+k.title,k.notify?t('reqTitleNotify'):t('reqTitleBook'),k.title);}
 });
-document.addEventListener('input',e=>{if(e.target.id==='q'){blogQ=e.target.value;document.getElementById('plist').innerHTML=postList();}});
+function fillField(d){if(!d)return;const b=d.querySelector('.fbody');if(b.innerHTML.trim())return;const {terms,list}=resMatches();b.innerHTML=fieldBody(d.dataset.g,list.filter(p=>p.group===d.dataset.g),terms);}
+document.addEventListener('toggle',e=>{if(e.target.matches&&e.target.matches('details.field')&&e.target.open)fillField(e.target);},true);
+document.addEventListener('change',e=>{if(e.target.id==='rf'){resFilter=e.target.value;refreshRes();}});
+let rqT;document.addEventListener('input',e=>{if(e.target.id==='rq'){resQ=e.target.value;clearTimeout(rqT);rqT=setTimeout(refreshRes,120);return;}if(e.target.id==='q'){blogQ=e.target.value;document.getElementById('plist').innerHTML=postList();}});
 document.getElementById('topSearch').addEventListener('keydown',e=>{if(e.key==='Enter'){blogQ=e.target.value;blogCat='all';if(location.hash==='#blog'){route();}else{location.hash='blog';}}});
 function setLang(l){lang=l;try{localStorage.setItem('hd-lang',l)}catch(e){}route();}
 document.getElementById('lang-en').onclick=()=>setLang('en');
