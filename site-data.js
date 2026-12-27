@@ -825,17 +825,11 @@ window.SITE={
    "abstract": "As vaccinated cohorts reach screening age, a concern is that women who received the human papillomavirus (HPV) vaccine will see screening as unnecessary. Lower screening among vaccinated women would erode the combined protection that guidelines assume. We tested whether vaccinated women are less likely to be screened. Cross-sectional analysis of the 2019 US National Health Interview Survey, the most recent wave with both HPV vaccination and cervical screening items, among women aged 21 to 34 (n = 3,300). Outcomes were ever having had a cervical screening test and having had one within three years. Survey-weighted logistic models adjusted for age, race and ethnicity, income, education, insurance and region gave adjusted risk differences (aRD); inverse probability weighting served as a check. 45.2% of women reported at least one HPV vaccine dose. Screening within three years was 80.8% among vaccinated and 69.3% among unvaccinated women (aRD 13.3 percentage points, 95% CI 9.6 to 17.0); inverse probability weighting gave 13.7 points. Ever screening differed by 11.9 points (8.5 to 15.3). Vaccinated women were more often screened in every subgroup: aged 21 to 24 (17.2 points), 25 to 29 (14.3) and 30 to 34 (9.6), low income (13.0), insured (13.5) and uninsured (13.8). The excess held after adjustment for usual source of care, wellness visits, recent births and partnership (13.0 points) and exceeded the excess for two negative-control outcomes, influenza vaccination (9.3) and preventive dental care (5.6). In the first US cohorts to reach screening age after vaccine introduction, HPV vaccination went with more, not less, cervical screening. The data do not support crowding out. The groups that need attention are unvaccinated women, who are less screened as well as unprotected."
   },
   {
-   "id": "can-chapter-26-be-counted-diagnostic-reliability",
-   "group": "med",
-   "title": "Can Chapter 26 Be Counted? Diagnostic Reliability Evidence and the Use of ICD-11 Traditional Medicine Codes in Health Statistics",
-   "authors": "Hoang Dao, Thao Tran",
-   "abstract": "ICD-11 added a supplementary chapter on traditional medicine conditions (Chapter 26, Module I), with 470 four-character categories for East Asian disorders and patterns, to be coded alongside conventional diagnoses. Coded data are only as reliable as the diagnoses behind them. We asked what published evidence says about the agreement between practitioners on the pattern diagnoses that Chapter 26 encodes. Structured review of inter-rater reliability studies of East Asian traditional medicine diagnosis. PubMed was searched to December 2026 for pattern, syndrome, tongue and pulse diagnosis combined with reliability terms (178 records). Studies reporting agreement between practitioners on pattern or constitutional diagnoses were included and their designs and agreement statistics extracted. Nine studies of practitioner agreement on pattern-level diagnoses met the criteria (2 to 8 raters, 25 to 90 patients or case records where stated). Agreement on full pattern diagnoses was slight to moderate: Cohen's or Light's kappa of 0.17 and 0.19 among six experts choosing among 73 patterns, below 0.20 among eight acupuncturists, 0.47 for two practitioners in a clinical sample and 0.56 with a structured instrument. Percentage agreement on the primary diagnosis ranged from 44% to 70%. Agreement was higher for coarse dimensions, reaching an agreement coefficient of 0.71 for deficiency versus excess but 0.25 for the qi-blood-fluid module in the same study. No study tested ICD-11 Chapter 26 categories directly. At the reliability levels reported, a coded pattern would often reflect the practitioner as much as the patient, and finer coding would lower agreement further. Before Chapter 26 codes are used for statistics, payment or research, field reliability studies of the codes themselves are needed, and reporting may be more trustworthy at the level of broad dimensions than of individual patterns."
-  },
-  {
    "id": "can-chapter-26-be-counted-practitioner-agreement",
    "group": "med",
    "title": "Can Chapter 26 Be Counted? Practitioner Agreement on Traditional Medicine Patterns, Their Use in Registered Trials, and What It Means for ICD-11 Coding",
-   "authors": "Hoang Dao, Thao Tran"
+   "authors": "Hoang Dao, Thao Tran",
+   "abstract": "ICD-11 added a supplementary chapter on traditional medicine conditions (Chapter 26, Module I), with 470 four-character categories for East Asian disorders and patterns, to be coded alongside conventional diagnoses. Coded data are only as reliable as the diagnoses behind them. We asked what published evidence says about the agreement between practitioners on the pattern diagnoses that Chapter 26 encodes. Structured review of inter-rater reliability studies of East Asian traditional medicine diagnosis. PubMed was searched to December 2026 for pattern, syndrome, tongue and pulse diagnosis combined with reliability terms (178 records). Studies reporting agreement between practitioners on pattern or constitutional diagnoses were included and their designs and agreement statistics extracted. Nine studies of practitioner agreement on pattern-level diagnoses met the criteria (2 to 8 raters, 25 to 90 patients or case records where stated). Agreement on full pattern diagnoses was slight to moderate: Cohen's or Light's kappa of 0.17 and 0.19 among six experts choosing among 73 patterns, below 0.20 among eight acupuncturists, 0.47 for two practitioners in a clinical sample and 0.56 with a structured instrument. Percentage agreement on the primary diagnosis ranged from 44% to 70%. Agreement was higher for coarse dimensions, reaching an agreement coefficient of 0.71 for deficiency versus excess but 0.25 for the qi-blood-fluid module in the same study. No study tested ICD-11 Chapter 26 categories directly. At the reliability levels reported, a coded pattern would often reflect the practitioner as much as the patient, and finer coding would lower agreement further. Before Chapter 26 codes are used for statistics, payment or research, field reliability studies of the codes themselves are needed, and reporting may be more trustworthy at the level of broad dimensions than of individual patterns."
   },
   {
    "id": "four-thousand-ways-to-measure-recovery",
@@ -868,15 +862,9 @@ window.SITE={
   {
    "id": "one-technique-two-literatures",
    "group": "med",
-   "title": "One Technique, Two Literatures: A Scoping Evidence Map of Gua Sha and Instrument-Assisted Soft Tissue Mobilisation",
+   "title": "One Technique, Two Literatures: A Three-Database Evidence Map, Citation Network and Trial Profile of Gua Sha and Instrument-Assisted Soft Tissue Mobilisation",
    "authors": "Hoang Dao, Thao Tran",
    "abstract": "Gua sha, a traditional East Asian scraping technique, and instrument-assisted soft tissue mobilisation (IASTM), used in sports medicine and physiotherapy, both involve repeated strokes over the skin with a smooth-edged tool. If the two literatures ignore each other, systematic reviews of either will miss half of the evidence. We mapped both bodies of research. Scoping review following PRISMA-ScR. We searched PubMed from inception to December 2026 for gua sha, scraping therapy, IASTM and Graston or Astym in titles and abstracts. Records were classified by label used (gua sha, IASTM, both), design, condition, first-author country and year with prespecified rules applied to titles and abstracts, and randomised trials were checked for sham or placebo control and sample size. We identified 313 records: 130 used only the gua sha label, 170 only IASTM terms, 10 neither, and 3 (1.0%) both. IASTM research contained 75 randomised trials against 32 for gua sha and focused on lower-limb tendon problems (66 records), neck and shoulder (42) and healthy or athletic volunteers (20). Gua sha research was led from China, Hong Kong or Taiwan in 82 of 130 records and covered a broader range of conditions, including breast engorgement and headache. Sham or placebo controls appeared in about 9% of trials in both literatures. Output grew in both after 2020 (gua sha 60, IASTM 113 records). Research on a single physical technique is split by name, region and discipline. Systematic reviews should search both vocabularies, and trialists should adopt shared outcome sets and credible sham controls."
-  },
-  {
-   "id": "one-technique-two-literatures-2",
-   "group": "med",
-   "title": "One Technique, Two Literatures: A Three-Database Evidence Map, Citation Network and Trial Profile of Gua Sha and Instrument-Assisted Soft Tissue Mobilisation",
-   "authors": "Hoang Dao, Thao Tran"
   },
   {
    "id": "two-and-a-half-pills-for-every-infection",
@@ -1439,21 +1427,6 @@ window.SITE={
    "title": "Easy Green: What Consumer Authorities Choose to Prove about Environmental Claims"
   },
   {
-   "id": "what-the-small-print-leaves-behind-2",
-   "group": "esg",
-   "title": "What the Small Print Leaves Behind"
-  },
-  {
-   "id": "who-asks-and-what-is-asked-2",
-   "group": "esg",
-   "title": "Who Asks and What Is Asked"
-  },
-  {
-   "id": "who-can-a-due-diligence-law-reach",
-   "group": "esg",
-   "title": "Who Can a Due Diligence Law Reach"
-  },
-  {
    "id": "certifying-tonnes",
    "group": "env",
    "title": "Labels as Licenses: Corporate Climate Claims and Demand for Certified Carbon Credits from an Existing Stock",
@@ -1555,9 +1528,12 @@ window.SITE={
    "abstract": "Regulators increasingly credit time-of-use pricing with capacity value, but the credited impacts are measured on customer meters, not in the system load that capacity must serve. Using hourly EIA-930 load for 88 grid zones and ten default time-of-use rollouts by eleven U.S. utilities, placebo injection along the observed rollout paths shows that public grid data cannot verify responses below 8.4 percent of the moved residential load: about 1,283 MW, worth $105 to $233 million a year in capacity. A within-day design at the hour the peak price ends lowers the floor to 2.0 percent (302 MW). The one-percent response metered for default customers, about 153 MW, lies below both floors, so capacity accreditation of default pricing must rest on metered baselines. A closed-form verification frontier, built from exposure, timing and the drift of load shapes, lets commissions see in advance which programs aggregate data can verify."
   },
   {
-   "id": "erasing-the-line-2",
+   "id": "erasing-the-line",
    "group": "env",
-   "title": "Erasing the Line: Provincial Mergers and the Border Enforcement Gap"
+   "title": "Erasing the Line: Provincial Mergers and the Border Enforcement Gap",
+   "abstract": "When pollution crosses a jurisdictional border, the government that could stop it bears only part of the damage, and the textbook remedy is to enlarge the jurisdiction. I develop a spatial theory that prices this remedy. Provinces choose enforcement at every location, smoke disperses with an exponential kernel of reach λ, and monitoring costs rise with distance from the capital at rate γ. A merger gains an internalization term within one spillover reach of the old line and loses a dilution term wherever the capital moves away; both have closed forms. The welfare-maximizing capital sits on the former border, and merging two provinces pays if and only if each is narrower than an explicit threshold that grows with the square root of λ/γ, in one or two dimensions. With pooled budgets the near-versus-far triple difference identifies the internalization term alone, provided it is purged of trends tied to the change in distance to the capital, which the same model says will shift burning. I take the theory to Vietnam's 1 July 2025 consolidation, which turned 31 of 134 interprovincial borders into internal lines, using every VIIRS fire detection from 2012 to October 2026. The apparent pre-merger drift at newly internal borders turns out to be a remoteness trend: cells that the merger would later place far from a capital had been burning relatively more since 2021. Net of remoteness-by-year effects, the share of near-border cells with any dry-season fire fell by 5.4 percentage points (standard error 2.1) from 52.5 percent, with a flat pre-period, while the change in detection counts is imprecise. The data do not pin down how fast enforcement fades with distance, so the calibration reports both regimes: with centralized monitoring the merger loses on fire control in almost every province, and with deconcentrated ranger stations it gains in most of them when damage is large. The dividend of consolidation therefore hinges on whether enforcement follows the capital or the territory.",
+   "jel": "H77, Q53, Q58, R11, O13",
+   "keywords": "fiscal federalism; jurisdictional mergers; transboundary pollution; crop and forest fires; enforcement; Vietnam"
   },
   {
    "id": "india-s-clean-air-programme-and-fine-particles",
@@ -2943,14 +2919,6 @@ window.SITE={
    "title": "Nobody Fills the Gap: What Other Donors Do When One Donor Leaves"
   },
   {
-   "id": "erasing-the-line",
-   "group": "pub",
-   "title": "Erasing the Line: Provincial Mergers and Fire Spillovers at Former Borders in Vietnam",
-   "abstract": "When pollution crosses a jurisdictional border, the government that could stop it bears only part of the damage, and the textbook remedy is to enlarge the jurisdiction. I develop a spatial theory that prices this remedy. Provinces choose enforcement at every location, smoke disperses with an exponential kernel of reach λ, and monitoring costs rise with distance from the capital at rate γ. A merger gains an internalization term within one spillover reach of the old line and loses a dilution term wherever the capital moves away; both have closed forms. The welfare-maximizing capital sits on the former border, and merging two provinces pays if and only if each is narrower than an explicit threshold that grows with the square root of λ/γ, in one or two dimensions. With pooled budgets the near-versus-far triple difference identifies the internalization term alone, provided it is purged of trends tied to the change in distance to the capital, which the same model says will shift burning. I take the theory to Vietnam's 1 July 2025 consolidation, which turned 31 of 134 interprovincial borders into internal lines, using every VIIRS fire detection from 2012 to October 2026. The apparent pre-merger drift at newly internal borders turns out to be a remoteness trend: cells that the merger would later place far from a capital had been burning relatively more since 2021. Net of remoteness-by-year effects, the share of near-border cells with any dry-season fire fell by 5.4 percentage points (standard error 2.1) from 52.5 percent, with a flat pre-period, while the change in detection counts is imprecise. The data do not pin down how fast enforcement fades with distance, so the calibration reports both regimes: with centralized monitoring the merger loses on fire control in almost every province, and with deconcentrated ranger stations it gains in most of them when damage is large. The dividend of consolidation therefore hinges on whether enforcement follows the capital or the territory.",
-   "jel": "H77, Q53, Q58, R11, O13",
-   "keywords": "fiscal federalism; jurisdictional mergers; transboundary pollution; crop and forest fires; enforcement; Vietnam"
-  },
-  {
    "id": "a-queue-that-rejects-no-one",
    "group": "pub",
    "title": "A Queue That Rejects No One: Randomized Waiting and Firm Entry"
@@ -3818,13 +3786,8 @@ window.SITE={
   {
    "id": "lucky-days-as-correlation-devices",
    "group": "behav",
-   "title": "Lucky Days as Correlation Devices",
+   "title": "Lucky Days as Correlation Devices: How Shared Calendars Coordinate Wedding Dates",
    "abstract": "Lucky dates act as public correlation devices; Japanese marriage registrations spike on focal dates without raising annual totals."
-  },
-  {
-   "id": "lucky-days-as-correlation-devices-2",
-   "group": "behav",
-   "title": "Lucky Days as Correlation Devices: How Shared Calendars Coordinate Wedding Dates"
   },
   {
    "id": "stories-sell",
@@ -4024,182 +3987,6 @@ window.SITE={
    "abstract": "From 1998 to 2026 the share of World Cup squad players who were born in a richer country and play for a poorer one rose from 3.0 to 18.4 percent, and reached 42.4 percent in African squads by 2022. The foreign-born share rose far more in poorer than in richer countries' squads."
   },
   {
-   "id": "no-click-collapse",
-   "group": "media",
-   "title": "No Click Collapse: Two Rollouts of Google's AI Overviews and Wikipedia Readership in Eight Languages",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Generative AI answers in search results could divert readers from the sources they summarise, a prospect often called the end of the click. We tested this for Wikipedia, the most summarised source on the web, using the August 2024 expansion of Google's AI Overviews to India, Japan, Indonesia, Mexico and Brazil, with answers in Hindi, Japanese, Indonesian, Spanish and Portuguese. With public daily page views for January 2024 to early March 2025, we compared these five language editions with 18 editions not yet covered, using two-way fixed-effects and event-study models. Mobile views of the five treated editions changed by -9.0% (95% CI -23.0 to +7.6) and desktop views by -5.1% (-12.3 to +2.7), within the range of placebo estimates for untreated editions (-9.5% to +9.0%). Language-specific estimates ranged from -35% in Hindi, where views were already falling before the expansion, to +8% in Japanese. Within the first six months, the expansion produced no detectable aggregate loss of Wikipedia readers, and the data rule out mobile losses larger than about a quarter. Concerns about generative search remain plausible, but they are not yet visible at the scale of whole language editions.",
-   "sub": {
-    "j": "Information, Communication & Society",
-    "d": "2026-12-23"
-   }
-  },
-  {
-   "id": "switched-off-not-redirected",
-   "group": "media",
-   "title": "Switched Off, Not Redirected: Four National TikTok Bans and Attention to Wikipedia",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "When governments ban a dominant short-video platform, where does the attention go? Displacement theories predict that some of it flows to other media, including information sources, but evidence from real bans is scarce. We studied Nepal's TikTok ban (13 November 2023, lifted 22 August 2024) and India's ban (29 June 2020) using public daily page views for Wikipedia language editions, comparing treated editions with 21 to 22 other mid-sized editions in difference-in-differences and event-study designs. Mobile views of Nepali Wikipedia rose 15.6% (95% CI 8.5 to 23.1) after the ban relative to the comparison editions and fell 43.1% (34 to 51) after the ban was lifted. Comparing the same winter season, Nepali mobile views relative to the comparison index were 21% higher during the ban than a year after it ended. Indian-language editions rose 26.5% after India's ban, but rising views in the weeks before it and a fade after two months make that estimate fragile. The symmetric on-off pattern in Nepal suggests that some attention removed from short video flows to reference information, and flows back when the platform returns.",
-   "sub": {
-    "j": "Telecommunications Policy",
-    "d": "2026-12-23"
-   }
-  },
-  {
-   "id": "half-life-outrage",
-   "group": "media",
-   "title": "The Half-Life of Outrage: Strategic Responses and the Life Cycle of Media Crises",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "When a celebrity, a firm or a ministry is caught in a storm of public criticism, it must decide whether to apologise, to fight back or to say nothing. Crisis communication theory tells it to match the response to the responsibility the public attributes to it. We propose a refinement, a verifiability rule: because the pool of deniers is determined in equilibrium, a denial is credible when the accusation cannot be checked at onset and worthless when the evidence is already public. A self-exciting model of hostile attention serves as the measurement model that links each response to the decay of attention and to a jump on the day it is made. We test the rule on an inventory of 495 crises from 49 countries between November 2021 and October 2026, 117 of them added after a time-stamped analysis plan in order to enlarge the cells of unverifiable claims, measuring each crisis by the daily Wikipedia pageviews and edit activity of the incumbent’s article and coding the evidence available at onset in two blind machine-assisted passes. The evidence is mixed. Within crises, the comparison between conceding and confronting moves as the rule predicts: when the claim was unverifiable, attention after a confrontation ran about one log point below its level after a concession, and when it was documented the two were the same. This triple difference replicates in the added crises, but it rests mainly on eight concessions to unverifiable claims (four in the added crises) and does not survive a familywise correction for multiple testing. Across crises, confronting an unverifiable claim is associated with 58 percent less cumulative attention than silence in the original sample, but the estimate does not replicate in the added crises, shrinks to 43 percent in the pooled sample (p = 0.065, one-sided) and is sensitive to the language edition used to measure attention. Apologies add almost no attention on the day they are made, and concession shortens small crises rather than lengthening them.",
-   "jel": "D83, L82, M31, M37, Z13",
-   "keywords": "media crisis; online firestorm; crisis communication; apology; denial; signalling; verifiability; attention; Wikipedia",
-   "sub": {
-    "j": "Public Relations Review",
-    "d": "2026-11-11"
-   }
-  },
-  {
-   "id": "two-majorities-at-once",
-   "group": "media",
-   "title": "Two Majorities at Once: Closed Circles and the Limits of the Spiral of Silence"
-  },
-  {
-   "id": "grading-fines-for-half-true-green-claims",
-   "group": "media",
-   "title": "Grading Fines for Half-True Green Claims"
-  },
-  {
-   "id": "spikes-not-brands",
-   "group": "media",
-   "title": "Spikes, Not Brands: Fireworks Competition Nights and Search Attention to Da Nang",
-   "authors": "Hoang Dao, Mai-Ly Nguyen, Huyen Thu Hoang",
-   "abstract": "Cities stage recurring spectacles in the belief that a famous event turns into a famous place. Using daily Google Trends for Da Nang and eight rival destinations across seven editions of the Da Nang International Fireworks Festival (37 competition nights), a synthetic-control gap model shows search interest rises 13.2% on a competition night (95% CI 8.0% to 18.6%) but is gone the next day; 15 to 45 days after the final night the gap is 0.7% (95% CI -1.7% to 3.3%). News coverage doubles on competition nights but does not enlarge the spikes. The festival buys salience by the evening, not by the season."
-  },
-  {
-   "id": "the-capacity-of-a-skeptic",
-   "group": "media",
-   "title": "The Capacity of a Skeptic: Targeted Persuasion and Protection in Networks"
-  },
-  {
-   "id": "corrected-but-not-deterred",
-   "group": "media",
-   "title": "Corrected but Not Deterred: Friction, Joining and Founding in Four Wikipedias"
-  },
-  {
-   "id": "noticed-not-politicized",
-   "group": "media",
-   "title": "Noticed, Not Politicized: Weather-Driven Smog, the Press and Attention to the State in Vietnam"
-  },
-  {
-   "id": "censorship-without-a-streisand-effect",
-   "group": "media",
-   "title": "Censorship Without a Streisand Effect: Turkey’s Wikipedia Block and the Slow Return of Its Readers",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Censorship can backfire by drawing attention to what is blocked, the so-called Streisand effect, or it can succeed by raising the cost of access until habits break. We examined Turkey's block of Wikipedia from 29 April 2017 to 26 December 2019 using public page-view counts for Turkish Wikipedia and 19 comparison language editions, estimated with two-way fixed-effects models on daily data for November 2016 to June 2020. Relative to the comparison editions, the block reduced Turkish Wikipedia's mobile views by 90.2% (95% CI 89.6 to 90.7) and desktop views by 65.9% (61.7 to 69.7). There was no surge of interest at the moment of blocking, and the residual share declined during the block, from 13% of the pre-block mobile level in mid-2017 to 7% in late 2019. After the Constitutional Court ended the block, traffic recovered only partly: over the next six months mobile views remained 66.8% (63.1 to 70.1) and desktop views 31.5% (21.5 to 40.3) below the pre-block counterfactual, with mobile views reaching about 40% of the pre-block level by mid-2020. The block worked as a deterrent, its effect deepened over time, and it outlasted its legal end."
-  },
-  {
-   "id": "watched-not-liked",
-   "group": "media",
-   "title": "Watched, Not Liked: Cultural Appeals and Audience Response to Tết Brand Films on YouTube",
-   "authors": "Hoang Dao, Mai-Ly Nguyen, Huyen Thu Hoang",
-   "abstract": "122 Tết films from 33 brands' official YouTube channels (2012 to 2027), appeals coded twice, likes and comments modelled at equal reach. Family, tradition or prosocial appeals earn the same likes as product-led films with the same views (ratio 0.98, 95% CI 0.46 to 2.10) and no more comments; within-brand, organic-reach and dictionary-coding checks agree. Humour is the only appeal with an engagement premium. The collectivist advantage seen in experiments does not appear in what platform audiences do."
-  },
-  {
-   "id": "shutdowns-decide-readers-return",
-   "group": "media",
-   "title": "Shutdowns Decide, Readers Return: Wikipedia Reading During Political Crises and Internet Shutdowns in Iran and Myanmar, 2019 to 2026",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Political crises raise the public's need for information, but governments in crisis often restrict the internet. Which force dominates for access to reference information? We analysed hourly page views of Persian and Burmese Wikipedia during three episodes: Iran's near-total shutdown of November 2019, Iran's mobile curfews during the protests of September and October 2022, and Myanmar's coup and staged shutdowns of February to April 2021. Views were benchmarked against 15 comparison editions and each edition's own hour-of-day pattern before the crisis. In the week after the coup, Burmese Wikipedia views during night hours reached 2.7 times their normal level. Shutdowns then reversed the surge: Persian Wikipedia fell to 10% of its normal level during the 2019 shutdown and recovered fully within a week of its end; Burmese night-time views fell to 69% of normal under nightly cuts, and mobile views fell to about 60% after mobile data and wireless broadband were cut, while desktop views held up. In Iran in 2022, mobile views during curfew hours were 11% lower than in other hours of the same days. Crisis demand for information is real, but access is set by the timing and channels that shutdowns target."
-  },
-  {
-   "id": "when-the-feeds-went-dark",
-   "group": "media",
-   "title": "When the Feeds Went Dark: Four Meta Outages and Wikipedia Use as Natural Experiments in Functional Displacement",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Theories of functional displacement predict that when a medium becomes unavailable, users move to media that meet the same needs. Platform outages offer rare natural experiments to test this claim at global scale. We used hourly page-view counts for every Wikipedia language edition around the 4 October 2021 outage of Facebook, Instagram and WhatsApp (about six hours) and the 5 March 2024 Meta outage (about two hours), comparing outage hours with the same weekday hours in the two weeks before and after. During the 2021 outage, total Wikipedia views rose by 4.0% on desktop and 3.0% on mobile relative to the reference days, effects at the edge of the range seen on placebo days (-4.4% to +2.3%). The rise built up over the outage, reaching about 5% in its final hours. In 2024 views did not rise (desktop -2.0%, mobile -1.1%). Responses varied by language: mobile views rose 22% in Persian, 10% in Arabic and Thai, and fell in several others. Social media time is not readily displaced toward encyclopaedic information; substitution, where it occurs, is small, delayed and concentrated in language communities that depend most on Meta's apps."
-  },
-  {
-   "id": "scoring-videos-not-viewers",
-   "group": "media",
-   "title": "Scoring Videos, Not Viewers: A Systematic Evidence Map of 537 Studies on the Quality of Health Information on YouTube, TikTok and Instagram",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Studies that rate the quality of health videos on social media have become one of the most common genres in health communication research. We mapped 537 articles and reviews indexed in OpenAlex to December 2026 that assess the quality, reliability or accuracy of health information on YouTube, TikTok, Instagram or other social platforms, classifying design, platform, instruments, conclusions and authorship with prespecified rules. The genre is dominated by one template: two thirds of records (66%) were cross-sectional content audits, 65% used the DISCERN instrument and 42% the Global Quality Score, and 53% concluded that information was of poor quality or misleading, against 16% that judged it good. YouTube appeared in 63% of records and TikTok in 46%, with TikTok studies rising from one in 2020 to 105 in 2026. A quarter of records (26%) had first authors in Turkey, followed by the United States (21%) and China (17%). Only 11% were experiments, so few studies measured what viewers learn or do. The field has documented poor quality many times over but rarely tested its consequences; research should shift from scoring videos to measuring effects on viewers and testing interventions."
-  },
-  {
-   "id": "scoring-videos-not-viewers-2",
-   "group": "media",
-   "title": "Scoring Videos, Not Viewers: How 1,697 Studies of Health Videos on YouTube, TikTok and Their Rivals Lost Touch With Audience Research",
-   "authors": "Hoang Dao, Mai-Ly Nguyen"
-  },
-  {
-   "id": "feeds-vs-friends",
-   "group": "media",
-   "title": "Feeds versus Friends? Platform Differences in the Frequency and Repertoire of Cyberbullying Exposure: Within-User Evidence from Vietnam",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Do social media platforms differ in how their users encounter cyberbullying, or only in how much? Drawing on affordance theory, networked publics, and algorithmic gatekeeping, we contrast an engagement-ranked short-video feed (TikTok) with a tie-based social network (Facebook). An anonymous survey of Vietnamese social media users asked each respondent to rate both platforms with identical, behaviorally anchored items. This lets us compare platforms within the same person and difference out stable individual reporting styles. Among the 284 adults (aged 19 and over) who had encountered cyberbullying, three patterns emerge. First, bullying is encountered somewhat more often on TikTok (+0.11 points on a five-point scale; Romano-Wolf adjusted p = 0.019). The gap is concentrated among respondents who use TikTok most and loses significance once the most-used platform is controlled, so time allocation accounts for much of it. Second, adults report a broader repertoire of bullying forms on Facebook (−0.28 forms on TikTok; adjusted p = 0.001). This gap holds up, and even widens slightly, under the usage control. It comes mainly from public ridicule, flaming above all, rather than from privacy-invading forms, and it is widest among respondents aged 26 and over, who have the longest Facebook histories. Third, TikTok is judged slightly more severe, again in step with usage. Our prior expectation that tie-based networks host more relational aggression receives partial support at most. We interpret the results as platform contrasts, not causal effects of architecture, and outline the measurement needed to separate the two.",
-   "jel": "L82, L86, D83, I31",
-   "keywords": "cyberbullying; platform affordances; algorithmic visibility; networked publics; TikTok; Facebook; Vietnam"
-  },
-  {
-   "id": "fewer-watched-as-many-looked",
-   "group": "media",
-   "title": "Fewer Watched, as Many Looked: Thursday Night Football Behind a Paywall",
-   "authors": "Hoang Dao, Trung Dinh Trinh",
-   "abstract": "In 2022 the National Football League's Thursday night games moved from free television to an exclusive subscription stream, and their published live audience fell by 42 percent. We measure a wider form of attention, the daily page views of each team's encyclopedia article, around 5,434 team-games from 2016 to 2026."
-  },
-  {
-   "id": "machine-source-credibility-after-chatgpt",
-   "group": "media",
-   "title": "Machine Source Credibility After ChatGPT: A Systematic Evidence Map of 353 Studies and a Disclosure-Contingent Account",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Do audiences trust content more or less when they believe a machine wrote it? Early experiments on automated journalism found little difference between machine and human authorship, but generative AI has transformed both the technology and the research field. We mapped 353 articles and reviews indexed in OpenAlex to December 2026 that study the credibility or trust of automated, algorithmic or AI-generated content, classifying their design, country, topic and reported direction of effect with prespecified rules. Research volume exploded: 299 records (85%) appeared in 2025 or 2026. Of 95 experiments, 38% had first authors in high-income countries, with China (16), the United States (13) and India (8) leading. Among experiments whose abstracts reported a direction, findings were split: 14.7% reported higher credibility for machine-attributed content, 10.5% lower and 9.5% no difference, and 40% manipulated disclosure labels. The field has moved from automated sports and finance stories to labelled generative content, without converging on a direction of effect. We propose a disclosure-contingent account in which credibility depends less on actual authorship than on what labels lead audiences to infer about human oversight, and outline tests that could settle it."
-  },
-  {
-   "id": "what-the-label-says-about-who-is-accountable",
-   "group": "media",
-   "title": "What the Label Says About Who Is Accountable: AI Disclosure Wording and Credibility in 90 Audience Experiments",
-   "authors": "Hoang Dao, Mai-Ly Nguyen"
-  },
-  {
-   "id": "telling-its-own-story",
-   "group": "media",
-   "title": "Telling Its Own Story: Vietnamese Outlets' Rising Share of Global English-Language News About Vietnam, GDELT 2014 to 2026",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Who reports a country to the world shapes its international image. Vietnam has invested in English-language state and commercial outlets while foreign news bureaus have shrunk. We used the GDELT event database, which codes events from news worldwide, to measure who supplied English-language coverage of events in Vietnam from 2014 to 2026. We sampled two days a month (309 days), identified the unique articles describing events located in Vietnam, and classified their sources by domain. The share of these articles published by Vietnamese outlets rose from 24.8% in 2014 to 2016 to 45.8% in 2023 to 2026, while major international outlets supplied 2% to 4% throughout, and the number of distinct foreign outlets reporting on Vietnam fell from about 4,700 to about 3,100 per period. Over the same years the coverage shifted toward cooperation and consultation events (from 41% to 48% of coded events) and its average tone turned from negative (-0.47 in 2015 to 2019) to positive (+0.96 in 2022 to 2026). Vietnam's international news presence is increasingly self-supplied, a form of mediated public diplomacy that foreign correspondence no longer balances."
-  },
-  {
-   "id": "holding-ground-while-others-withdraw",
-   "group": "media",
-   "title": "Holding Ground While Others Withdraw: State Outlets and the Supply of International News About Vietnam, With a Nine-Country Comparison in GDELT, 2014 to 2026",
-   "authors": "Hoang Dao, Mai-Ly Nguyen"
-  },
-  {
-   "id": "short-northern-and-online",
-   "group": "media",
-   "title": "Short, Northern and Online: A Systematic Evidence Map of Prebunking and Inoculation Research Against Misinformation",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Prebunking, which warns people about manipulation techniques before they meet misinformation, has moved from laboratory theory to platform campaigns. Policy uptake requires evidence that it works across countries, over time and in the field. We built a systematic evidence map of research on prebunking and psychological inoculation against misinformation, retrieving 286 articles and reviews indexed in OpenAlex to December 2026 and classifying their design, setting and outcomes with prespecified rules. Output grew from 7 records in 2020 to 101 in 2026. Of 126 experiments, 69% had first authors in high-income countries, led by the United States (33) and the United Kingdom (17). Only 12 experiments (9.5%) measured whether effects lasted beyond the session, and 17 (13.5%) were conducted in the field or on live platforms. Health (40 experiments) and political misinformation (35) dominated, and game-based interventions appeared in 17. The evidence is plentiful but narrow: short-term, online and concentrated in a few rich countries. Durability tests and trials in the Global South, where platform-based prebunking is being rolled out, should be priorities before prebunking becomes standard policy."
-  },
-  {
-   "id": "measured-once-deployed-everywhere",
-   "group": "media",
-   "title": "Measured Once, Deployed Everywhere: Prebunking Experiments Rarely Test Decay, and When They Do, Effects Fade",
-   "authors": "Hoang Dao, Mai-Ly Nguyen"
-  },
-  {
-   "id": "parasocial-no-more-a-systematic-evidence-map-of",
-   "group": "media",
-   "title": "Parasocial No More? A Systematic Evidence Map of Research on Relationships With AI Companions, and the Missing Evidence on Minors",
-   "authors": "Hoang Dao, Mai-Ly Nguyen",
-   "abstract": "Millions of people now hold ongoing conversations with AI companions, chatbots designed for friendship, romance or support. Parasocial interaction theory, built for one-way relationships with media figures, is the usual lens, but AI companions answer back. We mapped 317 articles and reviews indexed in OpenAlex to December 2026 on relationships with AI companions and social chatbots, classifying design, country, themes and populations with prespecified rules. Research grew from 9 records in 2023 to 212 in 2026. Conceptual essays (133) and qualitative studies (54) outnumbered experiments (53) and surveys (35), and only 9% of records used longitudinal or diary designs. Loneliness appeared in 42% of records and harms such as dependence or manipulation in 40%, while one platform, Replika, appeared in 21%. Minors appeared in only 9% of records, although adolescents are among the heaviest users and the focus of new regulation. The field has theorised and described AI companionship far faster than it has measured its effects over time. We argue that responsive companions turn parasocial interaction into a reciprocal but asymmetric relationship, and set out longitudinal and age-specific designs needed to inform policy."
-  },
-  {
-   "id": "relief-now-displacement-later-an-evidence-map-of",
-   "group": "media",
-   "title": "Relief Now, Displacement Later? An Evidence Map of 156 Studies of AI Companions, Their Time Horizons and the Thin Evidence on Adolescents",
-   "authors": "Hoang Dao, Mai-Ly Nguyen"
-  },
-  {
    "id": "machine-testimony-and-the-echo-problem",
    "group": "phil",
    "title": "Machine Testimony and the Echo Problem"
@@ -4343,6 +4130,176 @@ window.SITE={
    "id": "where-philosophers-stand",
    "group": "phil",
    "title": "Where Philosophers Stand: Location, Disagreement, and What the Question Is About"
+  },
+  {
+   "id": "no-click-collapse",
+   "group": "media",
+   "title": "No Click Collapse: Two Rollouts of Google's AI Overviews and Wikipedia Readership in Eight Languages",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Generative AI answers in search results could divert readers from the sources they summarise, a prospect often called the end of the click. We tested this for Wikipedia, the most summarised source on the web, using the August 2024 expansion of Google's AI Overviews to India, Japan, Indonesia, Mexico and Brazil, with answers in Hindi, Japanese, Indonesian, Spanish and Portuguese. With public daily page views for January 2024 to early March 2025, we compared these five language editions with 18 editions not yet covered, using two-way fixed-effects and event-study models. Mobile views of the five treated editions changed by -9.0% (95% CI -23.0 to +7.6) and desktop views by -5.1% (-12.3 to +2.7), within the range of placebo estimates for untreated editions (-9.5% to +9.0%). Language-specific estimates ranged from -35% in Hindi, where views were already falling before the expansion, to +8% in Japanese. Within the first six months, the expansion produced no detectable aggregate loss of Wikipedia readers, and the data rule out mobile losses larger than about a quarter. Concerns about generative search remain plausible, but they are not yet visible at the scale of whole language editions.",
+   "sub": {
+    "j": "Information, Communication & Society",
+    "d": "2026-12-23"
+   }
+  },
+  {
+   "id": "switched-off-not-redirected",
+   "group": "media",
+   "title": "Switched Off, Not Redirected: Four National TikTok Bans and Attention to Wikipedia",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "When governments ban a dominant short-video platform, where does the attention go? Displacement theories predict that some of it flows to other media, including information sources, but evidence from real bans is scarce. We studied Nepal's TikTok ban (13 November 2023, lifted 22 August 2024) and India's ban (29 June 2020) using public daily page views for Wikipedia language editions, comparing treated editions with 21 to 22 other mid-sized editions in difference-in-differences and event-study designs. Mobile views of Nepali Wikipedia rose 15.6% (95% CI 8.5 to 23.1) after the ban relative to the comparison editions and fell 43.1% (34 to 51) after the ban was lifted. Comparing the same winter season, Nepali mobile views relative to the comparison index were 21% higher during the ban than a year after it ended. Indian-language editions rose 26.5% after India's ban, but rising views in the weeks before it and a fade after two months make that estimate fragile. The symmetric on-off pattern in Nepal suggests that some attention removed from short video flows to reference information, and flows back when the platform returns.",
+   "sub": {
+    "j": "Telecommunications Policy",
+    "d": "2026-12-23"
+   }
+  },
+  {
+   "id": "half-life-outrage",
+   "group": "media",
+   "title": "The Half-Life of Outrage: Strategic Responses and the Life Cycle of Media Crises",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "When a celebrity, a firm or a ministry is caught in a storm of public criticism, it must decide whether to apologise, to fight back or to say nothing. Crisis communication theory tells it to match the response to the responsibility the public attributes to it. We propose a refinement, a verifiability rule: because the pool of deniers is determined in equilibrium, a denial is credible when the accusation cannot be checked at onset and worthless when the evidence is already public. A self-exciting model of hostile attention serves as the measurement model that links each response to the decay of attention and to a jump on the day it is made. We test the rule on an inventory of 495 crises from 49 countries between November 2021 and October 2026, 117 of them added after a time-stamped analysis plan in order to enlarge the cells of unverifiable claims, measuring each crisis by the daily Wikipedia pageviews and edit activity of the incumbent’s article and coding the evidence available at onset in two blind machine-assisted passes. The evidence is mixed. Within crises, the comparison between conceding and confronting moves as the rule predicts: when the claim was unverifiable, attention after a confrontation ran about one log point below its level after a concession, and when it was documented the two were the same. This triple difference replicates in the added crises, but it rests mainly on eight concessions to unverifiable claims (four in the added crises) and does not survive a familywise correction for multiple testing. Across crises, confronting an unverifiable claim is associated with 58 percent less cumulative attention than silence in the original sample, but the estimate does not replicate in the added crises, shrinks to 43 percent in the pooled sample (p = 0.065, one-sided) and is sensitive to the language edition used to measure attention. Apologies add almost no attention on the day they are made, and concession shortens small crises rather than lengthening them.",
+   "jel": "D83, L82, M31, M37, Z13",
+   "keywords": "media crisis; online firestorm; crisis communication; apology; denial; signalling; verifiability; attention; Wikipedia",
+   "sub": {
+    "j": "Public Relations Review",
+    "d": "2026-11-11"
+   }
+  },
+  {
+   "id": "two-majorities-at-once",
+   "group": "media",
+   "title": "Two Majorities at Once: Closed Circles and the Limits of the Spiral of Silence"
+  },
+  {
+   "id": "grading-fines-for-half-true-green-claims",
+   "group": "media",
+   "title": "Grading Fines for Half-True Green Claims"
+  },
+  {
+   "id": "spikes-not-brands",
+   "group": "media",
+   "title": "Spikes, Not Brands: Fireworks Competition Nights and Search Attention to Da Nang",
+   "authors": "Hoang Dao, Mai-Ly Nguyen, Huyen Thu Hoang",
+   "abstract": "Cities stage recurring spectacles in the belief that a famous event turns into a famous place. Using daily Google Trends for Da Nang and eight rival destinations across seven editions of the Da Nang International Fireworks Festival (37 competition nights), a synthetic-control gap model shows search interest rises 13.2% on a competition night (95% CI 8.0% to 18.6%) but is gone the next day; 15 to 45 days after the final night the gap is 0.7% (95% CI -1.7% to 3.3%). News coverage doubles on competition nights but does not enlarge the spikes. The festival buys salience by the evening, not by the season."
+  },
+  {
+   "id": "the-capacity-of-a-skeptic",
+   "group": "media",
+   "title": "The Capacity of a Skeptic: Targeted Persuasion and Protection in Networks"
+  },
+  {
+   "id": "corrected-but-not-deterred",
+   "group": "media",
+   "title": "Corrected but Not Deterred: Friction, Joining and Founding in Four Wikipedias"
+  },
+  {
+   "id": "noticed-not-politicized",
+   "group": "media",
+   "title": "Noticed, Not Politicized: Weather-Driven Smog, the Press and Attention to the State in Vietnam"
+  },
+  {
+   "id": "censorship-without-a-streisand-effect",
+   "group": "media",
+   "title": "Censorship Without a Streisand Effect: Turkey’s Wikipedia Block and the Slow Return of Its Readers",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Censorship can backfire by drawing attention to what is blocked, the so-called Streisand effect, or it can succeed by raising the cost of access until habits break. We examined Turkey's block of Wikipedia from 29 April 2017 to 26 December 2019 using public page-view counts for Turkish Wikipedia and 19 comparison language editions, estimated with two-way fixed-effects models on daily data for November 2016 to June 2020. Relative to the comparison editions, the block reduced Turkish Wikipedia's mobile views by 90.2% (95% CI 89.6 to 90.7) and desktop views by 65.9% (61.7 to 69.7). There was no surge of interest at the moment of blocking, and the residual share declined during the block, from 13% of the pre-block mobile level in mid-2017 to 7% in late 2019. After the Constitutional Court ended the block, traffic recovered only partly: over the next six months mobile views remained 66.8% (63.1 to 70.1) and desktop views 31.5% (21.5 to 40.3) below the pre-block counterfactual, with mobile views reaching about 40% of the pre-block level by mid-2020. The block worked as a deterrent, its effect deepened over time, and it outlasted its legal end."
+  },
+  {
+   "id": "watched-not-liked",
+   "group": "media",
+   "title": "Watched, Not Liked: Cultural Appeals and Audience Response to Tết Brand Films on YouTube",
+   "authors": "Hoang Dao, Mai-Ly Nguyen, Huyen Thu Hoang",
+   "abstract": "122 Tết films from 33 brands' official YouTube channels (2012 to 2027), appeals coded twice, likes and comments modelled at equal reach. Family, tradition or prosocial appeals earn the same likes as product-led films with the same views (ratio 0.98, 95% CI 0.46 to 2.10) and no more comments; within-brand, organic-reach and dictionary-coding checks agree. Humour is the only appeal with an engagement premium. The collectivist advantage seen in experiments does not appear in what platform audiences do."
+  },
+  {
+   "id": "shutdowns-decide-readers-return",
+   "group": "media",
+   "title": "Shutdowns Decide, Readers Return: Wikipedia Reading During Political Crises and Internet Shutdowns in Iran and Myanmar, 2019 to 2026",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Political crises raise the public's need for information, but governments in crisis often restrict the internet. Which force dominates for access to reference information? We analysed hourly page views of Persian and Burmese Wikipedia during three episodes: Iran's near-total shutdown of November 2019, Iran's mobile curfews during the protests of September and October 2022, and Myanmar's coup and staged shutdowns of February to April 2021. Views were benchmarked against 15 comparison editions and each edition's own hour-of-day pattern before the crisis. In the week after the coup, Burmese Wikipedia views during night hours reached 2.7 times their normal level. Shutdowns then reversed the surge: Persian Wikipedia fell to 10% of its normal level during the 2019 shutdown and recovered fully within a week of its end; Burmese night-time views fell to 69% of normal under nightly cuts, and mobile views fell to about 60% after mobile data and wireless broadband were cut, while desktop views held up. In Iran in 2022, mobile views during curfew hours were 11% lower than in other hours of the same days. Crisis demand for information is real, but access is set by the timing and channels that shutdowns target."
+  },
+  {
+   "id": "when-the-feeds-went-dark",
+   "group": "media",
+   "title": "When the Feeds Went Dark: Four Meta Outages and Wikipedia Use as Natural Experiments in Functional Displacement",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Theories of functional displacement predict that when a medium becomes unavailable, users move to media that meet the same needs. Platform outages offer rare natural experiments to test this claim at global scale. We used hourly page-view counts for every Wikipedia language edition around the 4 October 2021 outage of Facebook, Instagram and WhatsApp (about six hours) and the 5 March 2024 Meta outage (about two hours), comparing outage hours with the same weekday hours in the two weeks before and after. During the 2021 outage, total Wikipedia views rose by 4.0% on desktop and 3.0% on mobile relative to the reference days, effects at the edge of the range seen on placebo days (-4.4% to +2.3%). The rise built up over the outage, reaching about 5% in its final hours. In 2024 views did not rise (desktop -2.0%, mobile -1.1%). Responses varied by language: mobile views rose 22% in Persian, 10% in Arabic and Thai, and fell in several others. Social media time is not readily displaced toward encyclopaedic information; substitution, where it occurs, is small, delayed and concentrated in language communities that depend most on Meta's apps."
+  },
+  {
+   "id": "scoring-videos-not-viewers",
+   "group": "media",
+   "title": "Scoring Videos, Not Viewers: How 1,697 Studies of Health Videos on YouTube, TikTok and Their Rivals Lost Touch With Audience Research",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Studies that rate the quality of health videos on social media have become one of the most common genres in health communication research. We mapped 537 articles and reviews indexed in OpenAlex to December 2026 that assess the quality, reliability or accuracy of health information on YouTube, TikTok, Instagram or other social platforms, classifying design, platform, instruments, conclusions and authorship with prespecified rules. The genre is dominated by one template: two thirds of records (66%) were cross-sectional content audits, 65% used the DISCERN instrument and 42% the Global Quality Score, and 53% concluded that information was of poor quality or misleading, against 16% that judged it good. YouTube appeared in 63% of records and TikTok in 46%, with TikTok studies rising from one in 2020 to 105 in 2026. A quarter of records (26%) had first authors in Turkey, followed by the United States (21%) and China (17%). Only 11% were experiments, so few studies measured what viewers learn or do. The field has documented poor quality many times over but rarely tested its consequences; research should shift from scoring videos to measuring effects on viewers and testing interventions."
+  },
+  {
+   "id": "feeds-vs-friends",
+   "group": "media",
+   "title": "Feeds versus Friends? Platform Differences in the Frequency and Repertoire of Cyberbullying Exposure: Within-User Evidence from Vietnam",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Do social media platforms differ in how their users encounter cyberbullying, or only in how much? Drawing on affordance theory, networked publics, and algorithmic gatekeeping, we contrast an engagement-ranked short-video feed (TikTok) with a tie-based social network (Facebook). An anonymous survey of Vietnamese social media users asked each respondent to rate both platforms with identical, behaviorally anchored items. This lets us compare platforms within the same person and difference out stable individual reporting styles. Among the 284 adults (aged 19 and over) who had encountered cyberbullying, three patterns emerge. First, bullying is encountered somewhat more often on TikTok (+0.11 points on a five-point scale; Romano-Wolf adjusted p = 0.019). The gap is concentrated among respondents who use TikTok most and loses significance once the most-used platform is controlled, so time allocation accounts for much of it. Second, adults report a broader repertoire of bullying forms on Facebook (−0.28 forms on TikTok; adjusted p = 0.001). This gap holds up, and even widens slightly, under the usage control. It comes mainly from public ridicule, flaming above all, rather than from privacy-invading forms, and it is widest among respondents aged 26 and over, who have the longest Facebook histories. Third, TikTok is judged slightly more severe, again in step with usage. Our prior expectation that tie-based networks host more relational aggression receives partial support at most. We interpret the results as platform contrasts, not causal effects of architecture, and outline the measurement needed to separate the two.",
+   "jel": "L82, L86, D83, I31",
+   "keywords": "cyberbullying; platform affordances; algorithmic visibility; networked publics; TikTok; Facebook; Vietnam"
+  },
+  {
+   "id": "fewer-watched-as-many-looked",
+   "group": "media",
+   "title": "Fewer Watched, as Many Looked: Thursday Night Football Behind a Paywall",
+   "authors": "Hoang Dao, Trung Dinh Trinh",
+   "abstract": "In 2022 the National Football League's Thursday night games moved from free television to an exclusive subscription stream, and their published live audience fell by 42 percent. We measure a wider form of attention, the daily page views of each team's encyclopedia article, around 5,434 team-games from 2016 to 2026."
+  },
+  {
+   "id": "machine-source-credibility-after-chatgpt",
+   "group": "media",
+   "title": "Machine Source Credibility After ChatGPT: A Systematic Evidence Map of 353 Studies and a Disclosure-Contingent Account",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Do audiences trust content more or less when they believe a machine wrote it? Early experiments on automated journalism found little difference between machine and human authorship, but generative AI has transformed both the technology and the research field. We mapped 353 articles and reviews indexed in OpenAlex to December 2026 that study the credibility or trust of automated, algorithmic or AI-generated content, classifying their design, country, topic and reported direction of effect with prespecified rules. Research volume exploded: 299 records (85%) appeared in 2025 or 2026. Of 95 experiments, 38% had first authors in high-income countries, with China (16), the United States (13) and India (8) leading. Among experiments whose abstracts reported a direction, findings were split: 14.7% reported higher credibility for machine-attributed content, 10.5% lower and 9.5% no difference, and 40% manipulated disclosure labels. The field has moved from automated sports and finance stories to labelled generative content, without converging on a direction of effect. We propose a disclosure-contingent account in which credibility depends less on actual authorship than on what labels lead audiences to infer about human oversight, and outline tests that could settle it."
+  },
+  {
+   "id": "what-the-label-says-about-who-is-accountable",
+   "group": "media",
+   "title": "What the Label Says About Who Is Accountable: AI Disclosure Wording and Credibility in 90 Audience Experiments",
+   "authors": "Hoang Dao, Mai-Ly Nguyen"
+  },
+  {
+   "id": "telling-its-own-story",
+   "group": "media",
+   "title": "Telling Its Own Story: Vietnamese Outlets' Rising Share of Global English-Language News About Vietnam, GDELT 2014 to 2026",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Who reports a country to the world shapes its international image. Vietnam has invested in English-language state and commercial outlets while foreign news bureaus have shrunk. We used the GDELT event database, which codes events from news worldwide, to measure who supplied English-language coverage of events in Vietnam from 2014 to 2026. We sampled two days a month (309 days), identified the unique articles describing events located in Vietnam, and classified their sources by domain. The share of these articles published by Vietnamese outlets rose from 24.8% in 2014 to 2016 to 45.8% in 2023 to 2026, while major international outlets supplied 2% to 4% throughout, and the number of distinct foreign outlets reporting on Vietnam fell from about 4,700 to about 3,100 per period. Over the same years the coverage shifted toward cooperation and consultation events (from 41% to 48% of coded events) and its average tone turned from negative (-0.47 in 2015 to 2019) to positive (+0.96 in 2022 to 2026). Vietnam's international news presence is increasingly self-supplied, a form of mediated public diplomacy that foreign correspondence no longer balances."
+  },
+  {
+   "id": "holding-ground-while-others-withdraw",
+   "group": "media",
+   "title": "Holding Ground While Others Withdraw: State Outlets and the Supply of International News About Vietnam, With a Nine-Country Comparison in GDELT, 2014 to 2026",
+   "authors": "Hoang Dao, Mai-Ly Nguyen"
+  },
+  {
+   "id": "short-northern-and-online",
+   "group": "media",
+   "title": "Short, Northern and Online: A Systematic Evidence Map of Prebunking and Inoculation Research Against Misinformation",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Prebunking, which warns people about manipulation techniques before they meet misinformation, has moved from laboratory theory to platform campaigns. Policy uptake requires evidence that it works across countries, over time and in the field. We built a systematic evidence map of research on prebunking and psychological inoculation against misinformation, retrieving 286 articles and reviews indexed in OpenAlex to December 2026 and classifying their design, setting and outcomes with prespecified rules. Output grew from 7 records in 2020 to 101 in 2026. Of 126 experiments, 69% had first authors in high-income countries, led by the United States (33) and the United Kingdom (17). Only 12 experiments (9.5%) measured whether effects lasted beyond the session, and 17 (13.5%) were conducted in the field or on live platforms. Health (40 experiments) and political misinformation (35) dominated, and game-based interventions appeared in 17. The evidence is plentiful but narrow: short-term, online and concentrated in a few rich countries. Durability tests and trials in the Global South, where platform-based prebunking is being rolled out, should be priorities before prebunking becomes standard policy."
+  },
+  {
+   "id": "measured-once-deployed-everywhere",
+   "group": "media",
+   "title": "Measured Once, Deployed Everywhere: Prebunking Experiments Rarely Test Decay, and When They Do, Effects Fade",
+   "authors": "Hoang Dao, Mai-Ly Nguyen"
+  },
+  {
+   "id": "parasocial-no-more-a-systematic-evidence-map-of",
+   "group": "media",
+   "title": "Parasocial No More? A Systematic Evidence Map of Research on Relationships With AI Companions, and the Missing Evidence on Minors",
+   "authors": "Hoang Dao, Mai-Ly Nguyen",
+   "abstract": "Millions of people now hold ongoing conversations with AI companions, chatbots designed for friendship, romance or support. Parasocial interaction theory, built for one-way relationships with media figures, is the usual lens, but AI companions answer back. We mapped 317 articles and reviews indexed in OpenAlex to December 2026 on relationships with AI companions and social chatbots, classifying design, country, themes and populations with prespecified rules. Research grew from 9 records in 2023 to 212 in 2026. Conceptual essays (133) and qualitative studies (54) outnumbered experiments (53) and surveys (35), and only 9% of records used longitudinal or diary designs. Loneliness appeared in 42% of records and harms such as dependence or manipulation in 40%, while one platform, Replika, appeared in 21%. Minors appeared in only 9% of records, although adolescents are among the heaviest users and the focus of new regulation. The field has theorised and described AI companionship far faster than it has measured its effects over time. We argue that responsive companions turn parasocial interaction into a reciprocal but asymmetric relationship, and set out longitudinal and age-specific designs needed to inform policy."
+  },
+  {
+   "id": "relief-now-displacement-later-an-evidence-map-of",
+   "group": "media",
+   "title": "Relief Now, Displacement Later? An Evidence Map of 156 Studies of AI Companions, Their Time Horizons and the Thin Evidence on Adolescents",
+   "authors": "Hoang Dao, Mai-Ly Nguyen"
   },
   {
    "id": "hospital-pricing",
@@ -4653,15 +4610,10 @@ window.SITE={
   {
    "id": "graded-at-capital",
    "group": "edu",
-   "title": "Graded at the Capital: Provincial Mergers and the Transfer of Essay-Grading Norms",
+   "title": "Graded at the Capital: How Provincial Mergers Choose a Grading Standard",
    "abstract": "When public agencies merge and their staff stay put, whose discretionary standards survive? Vietnam’s 2025 consolidation of 63 provinces into 34 replaced province-specific essay-grading boards with one board per new province, while machine-scored subjects were untouched. Using 8.9 million candidate records from the national graduation examination (2018 to 2026), which reproduce official aggregates exactly, I measure each former province’s grading leniency as its Literature score net of machine-scored performance. Merging had no average effect on essay scores. Beneath that zero, each merged unit moved toward the pre-merger leniency of the predecessor that kept the capital and its education department. The ordering is the main result: across the 23 merged units the rank correlation between this host-minus-average gap and the change in essay scores is 0.72, and redrawing hosts with probabilities from a model of how capitals were chosen gives p = 0.004. Corrected for measurement error, the share of the host’s deviation that a merged board passed on is about 1.3 to 1.7 in designs robust to extreme units, slightly more than full adoption, and the excess comes from strict hosts, as a rubric that limits generosity but not strictness predicts. Mathematics and the other machine-scored subjects do not respond, and the host-gap is unrelated to essay skill measured in 2016, when outside universities graded each province’s essays. The norm follows the department’s seat, where essays were graded, rather than the name of the new province. The shift changes the status of about one in ten candidates in the top decile of the Literature-based admission block.",
    "jel": "H77, I21, I28, D73, H11",
    "keywords": "jurisdiction size; mergers; grading standards; rater severity; organizational norms; high-stakes exams; Vietnam"
-  },
-  {
-   "id": "graded-at-the-capital",
-   "group": "edu",
-   "title": "Graded at the Capital: How Provincial Mergers Choose a Grading Standard"
   },
   {
    "id": "capability-bounded-ai",
@@ -4792,15 +4744,10 @@ window.SITE={
   {
    "id": "priced-by-decree",
    "group": "urban",
-   "title": "Priced by Decree: Official Land Values and Farmland Conversion at Vietnam's Administrative Boundaries",
+   "title": "Priced by Decree: Official Farmland Values and the Pace of Land Conversion in Vietnam",
    "abstract": "Vietnamese provinces set official land prices by decree, and those prices fix the compensation farmers receive when the state recovers land and the fee households pay to convert their own fields. The schedules jump at administrative lines that soil and markets ignore. I digitize the 2020–2024 tables for 8,729 communes in 53 provinces, match them to 1.3 million 500 m cells with annual 10 m land cover for 2017–2023, and estimate the effect of the official farmland price on conversion using boundaries nested at three tiers: provinces, districts within a province, and communes within a district. Across commune boundaries inside the same district, where every district and provincial policy is held fixed, a 10 percent higher official farmland price raises the share of 2017 cropland built up by 2023 by 0.15 percentage points (an elasticity of about 0.12; p = 0.004). A simple model with a household-conversion channel and a state-acquisition channel predicts this sign when compensation sits below farmers’ reservation values. The 2020 province-wide reset of the tables yields flat pre-trends and imprecise post-reset effects. Finally, I document how the July 2025 merger of 63 provinces into 34 rewrote the tables: most merged provinces erased the old discontinuity in rural farmland prices, raising them most where they had been lowest. Combining the two pieces gives a forecast of the merger’s effect on farmland conversion before post-merger land cover exists.",
    "jel": "R14, R52, Q15, H71, O13, P26",
    "keywords": "administrative prices; land conversion; land acquisition; boundary discontinuity; Vietnam; provincial merger"
-  },
-  {
-   "id": "priced-by-decree-2",
-   "group": "urban",
-   "title": "Priced by Decree: Official Farmland Values and the Pace of Land Conversion in Vietnam"
   },
   {
    "id": "who-pays-for-open-seats-school-lotteries-house-p",
@@ -5362,13 +5309,13 @@ window.SITE={
    "en": "Sociology",
    "vi": "Xã hội học"
   },
-  "media": {
-   "en": "Communication & Media",
-   "vi": "Truyền thông và báo chí"
-  },
   "phil": {
    "en": "Philosophy",
    "vi": "Triết học"
+  },
+  "media": {
+   "en": "Communication & Media",
+   "vi": "Truyền thông và báo chí"
   },
   "health": {
    "en": "Health Economics",
